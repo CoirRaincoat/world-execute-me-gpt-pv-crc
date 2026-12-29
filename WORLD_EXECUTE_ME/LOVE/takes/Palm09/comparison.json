@@ -1,0 +1,40 @@
+{
+  "reference": "LOVE-PalmLight.mp4",
+  "candidate": "LOVE-Palm09.mp4",
+  "clip_frame_0_local_f": 151,
+  "edit_clip_frames_inclusive": [
+    324,
+    712
+  ],
+  "aac_packets": [
+    569,
+    569
+  ],
+  "aac_payloads_identical": true,
+  "aac_timing_and_config_identical": true,
+  "duration_seconds": [
+    13.166666666666666,
+    13.166666666666666
+  ],
+  "decoded_frames": [
+    790,
+    790
+  ],
+  "fps": 60,
+  "bad_pts_stream_and_clip_frame": [],
+  "exact_head_frames": 324,
+  "head_frames": 324,
+  "exact_tail_frames": 77,
+  "tail_frames": 77,
+  "boundary_yuv_mae_by_local_f": {},
+  "unexpected_clip_frames": [],
+  "changed_edit_frames": 380,
+  "core_luma_mae_by_local_f": {
+    "550": 22.7685,
+    "620": 25.26618,
+    "665": 25.19213,
+    "704": 25.24777
+  },
+  "errors": [],
+  "passed": true
+}

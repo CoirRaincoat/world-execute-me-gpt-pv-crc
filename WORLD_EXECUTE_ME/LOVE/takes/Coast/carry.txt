@@ -1,0 +1,14 @@
+file '../Infinite/segment2.mp4'
+duration 1.4166666667
+file 'segment3.mp4'
+duration 0.6666666667
+file 'segment4.mp4'
+duration 0.2000000000
+file 'segment5.mp4'
+duration 0.2000000000
+file 'segment6.mp4'
+duration 0.2666666667
+file 'segment7.mp4'
+duration 0.2500000000
+file 'segment8.mp4'
+duration 0.4666666667

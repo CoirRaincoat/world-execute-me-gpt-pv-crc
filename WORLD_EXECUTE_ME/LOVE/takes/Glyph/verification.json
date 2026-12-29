@@ -1,0 +1,40 @@
+{
+  "output": "LOVE-Glyph.mp4",
+  "source": "LOVE-Flux.mp4",
+  "source_sha256": "721da5c93f1c53d06c11bf1db19f9c442753930dd3c15835fe09c058f61b4c7e",
+  "bytes": 231694646,
+  "sha256": "0f7eaa59854457bd3271753cb3261011641d05ecd28ed051791b965117e016a2",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    493,
+    545,
+    596,
+    648,
+    696,
+    750
+  ],
+  "edited_range_half_open": [
+    493,
+    750
+  ],
+  "rendered_packets": 257,
+  "prefix_packets_identical": 493,
+  "suffix_packets_identical": 3699,
+  "changed_video_packets": 224,
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

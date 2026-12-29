@@ -1,0 +1,28 @@
+{
+  "axesPreview": {
+    "angleMaxDegPerFrame": 3.9272493496017447,
+    "entryMaxSpeed": 35.313939557036086,
+    "entryMaxAcceleration": 10.401659601852163,
+    "rulerReversed": []
+  },
+  "flow": {
+    "angleMaxDegPerFrame": 1.1574710815524414,
+    "entryMaxSpeed": 14.935402666118343,
+    "entryMaxAcceleration": 2.034470903837322,
+    "rulerReversed": []
+  },
+  "interceptions": [
+    {
+      "frame": 526,
+      "difference": 2.7755575615628914e-16
+    },
+    {
+      "frame": 554,
+      "difference": 1.1102230246251565e-16
+    },
+    {
+      "frame": 610,
+      "difference": 8.326672684688674e-17
+    }
+  ]
+}

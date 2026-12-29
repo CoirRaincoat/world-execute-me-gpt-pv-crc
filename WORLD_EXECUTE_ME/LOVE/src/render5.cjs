@@ -1,0 +1,57 @@
+// node src/render5.cjs <ffmpeg> [0|1|2|join|all] — regenerate each reel independently
+const {spawn,spawnSync}=require('node:child_process')
+const {once}=require('node:events')
+const {createCanvas}=require('@napi-rs/canvas')
+const path=require('node:path'),fs=require('node:fs'),crypto=require('node:crypto')
+const root=path.resolve(__dirname,'..'),build=path.join(root,'frames','v5')
+const music=path.resolve(root,'../film/assets/song.mp3')
+const m=require('./pulse.json'),ff=process.argv[2]||'ffmpeg',mode=process.argv[3]||'all'
+const {fps,frames}=m,w=1920,h=1080
+const start=m.start-32*60/m.bpm
+if(crypto.createHash('sha256').update(fs.readFileSync(music)).digest('hex')!==m.sha256)throw Error('Wrong recording')
+fs.mkdirSync(build,{recursive:true})
+const stills=[
+ {94:'point',174:'volume',320:'circle',540:'tangent',727:'limit'},
+ {16:'switch',64:'charge',110:'wave',132:'current',151:'bank',180:'level',195:'direct',302:'medallion',339:'axis',389:'flip',525:'time',566:'AD',628:'BC',737:'unite',800:'chain',875:'pendant'},
+ {70:'pulse',198:'centre',325:'one',479:'run',588:'latch',732:'prison',853:'return'}
+]
+async function reel(i){
+ const draw=require('./'+['dimension5','sequence-v5','loop5'][i]+'.cjs')
+ const surface=createCanvas(w,h),g=surface.getContext('2d')
+ const encoder=spawn(ff,['-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgba','-s',w+'x'+h,'-r',String(fps),'-i','pipe:0',
+ '-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','fast','-threads','7','-crf','15','-g','30','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',
+ 'r'+i+'.mp4'],{windowsHide:true,cwd:build,stdio:['pipe','ignore','inherit']})
+ const done=once(encoder,'close')
+ try{
+   for(let f=0;f<frames;f++){
+     g.setTransform(w/1600,0,0,w/1600,0,0);g.save();g.lineJoin='round';g.lineCap='butt'
+     draw(g,f);g.restore()
+     if(stills[i][f])fs.writeFileSync(path.join(build,stills[i][f]+'.png'),surface.toBuffer('image/png'))
+     if(!encoder.stdin.write(Buffer.from(surface.data())))await once(encoder.stdin,'drain')
+     if(!(f%200))console.log('reel',i,'frame',f)
+   }
+ }finally{encoder.stdin.end()}
+ const [rc]=await done
+ if(rc)throw Error('Video encoder '+rc)
+}
+function mux(full){
+ // Use exact frame timestamps (MP4 concat rounds durations to milliseconds).
+ const output=path.join(root,full?'LOVE-GPT-v5.mp4':'LOVE-GPT-v5-focus.mp4')
+ const dur=(full?3:1)*frames/fps
+ const input=full?['-f','concat','-safe','0','-i','reels.txt']:['-i','r1.mp4']
+ const args=['-loglevel','error','-y',...input,'-ss',(full?start:m.start).toFixed(8),'-t',dur.toFixed(8),'-i',music,
+ '-map','0:v:0','-map','1:a:0','-c:v','copy','-af','volume=-2.8dB,afade=t=in:d=0.014,afade=t=out:st='+(dur-.114).toFixed(6)+':d=0.114',
+ '-c:a','aac','-b:a','256k','-ar','44100','-metadata','title=LOVE 05 | '+(full?'96':'32')+' beats','-metadata','artist=Music by Mili','-movflags','+faststart',output]
+ const result=spawnSync(ff,args,{cwd:build,windowsHide:true,stdio:'inherit'})
+ if(result.status!==0)throw Error('Mux failed')
+ console.log({start:full?start:m.start,output,dur})
+}
+async function main(){
+ if(/^[012]$/.test(mode))return reel(+mode)
+ if(mode==='all')for(let i of [0,1,2])await reel(i)
+ if(mode==='all'||mode==='join'){
+  fs.writeFileSync(path.join(build,'reels.txt'),[0,1,2].map(i=>'file r'+i+'.mp4\nduration '+(frames/fps).toFixed(8)).join('\n')+'\n')
+  mux(false);mux(true)
+ }
+}
+main().catch(e=>{console.error(e);process.exitCode=1})

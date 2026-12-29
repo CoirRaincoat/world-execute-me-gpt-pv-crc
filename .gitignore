@@ -1,0 +1,14 @@
+*.mp4
+*.wav
+*.zip
+*.o
+*.log
+*.mbtree
+*.pyc
+__pycache__/
+node_modules/
+.venv/
+.env*
+**/.DS_Store
+**/Thumbs.db
+.restore-cache/

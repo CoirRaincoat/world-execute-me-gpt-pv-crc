@@ -1,0 +1,16 @@
+{
+  "drawing": "hover4",
+  "frames": [
+    475,
+    840
+  ],
+  "posesChecked": 366,
+  "maxPosePx": 0.0001904220681359985,
+  "contact": [
+    658,
+    705
+  ],
+  "contactFrames": 48,
+  "maxRimPx": 1.5252689837551246e-13,
+  "maxStarPx": 1.5252689837551246e-13
+}

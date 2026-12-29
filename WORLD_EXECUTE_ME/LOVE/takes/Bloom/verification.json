@@ -1,0 +1,199 @@
+[
+  {
+    "file": "LOVE-Bloom.mp4",
+    "bytes": 132840956,
+    "frames": 2658,
+    "fps": 60,
+    "seconds": 44.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "a35156a88d6085b1436410d51c05080d5e61dfbb583d8ed43bfafa7a1b58730d",
+    "audio_identical_to": "../Rush/LOVE-Rush.mp4",
+    "luma_range": [
+      20.42,
+      237.83
+    ],
+    "largest_frame_changes": [
+      1090,
+      2009,
+      2008,
+      1091,
+      2602,
+      1772,
+      2007,
+      1773,
+      1089,
+      1529
+    ],
+    "cuts_mean_8bit_diff": {
+      "222": 0.512,
+      "443": 0.034,
+      "621": 3.526,
+      "665": 0.06,
+      "886": 1.968,
+      "1108": 2.732,
+      "1314": 1.023,
+      "1534": 24.074,
+      "1772": 28.891,
+      "1828": 17.784,
+      "1888": 4.659,
+      "1998": 22.314,
+      "2109": 2.95,
+      "2235": 2.199,
+      "2349": 6.01,
+      "2478": 0.159,
+      "2563": 0.932,
+      "2596": 5.826,
+      "2627": 16.123
+    },
+    "impact_markers": {
+      "873": 0.25,
+      "885": 1.19,
+      "886": 1.97,
+      "887": 0.42,
+      "1772": 28.89,
+      "1828": 17.78,
+      "1911": 3.07,
+      "1967": 2.46,
+      "1993": 2.71,
+      "2077": 0.59,
+      "2270": 3.67,
+      "2298": 6.66,
+      "2326": 4.79,
+      "2548": 17.56,
+      "2575": 11.78
+    },
+    "if_motion_peaks": {
+      "1772": 1772,
+      "1828": 1828
+    }
+  },
+  {
+    "file": "LOVE-Bloom-sprint.mp4",
+    "bytes": 33998492,
+    "frames": 665,
+    "fps": 60,
+    "seconds": 11.083333,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "d4e6b7fda6d660b49e5c6ace52e5b7074cf30276c4121333dbbb9b6d71c486f5",
+    "audio_identical_to": null,
+    "luma_range": [
+      20.42,
+      231.68
+    ],
+    "largest_frame_changes": [
+      647,
+      648,
+      646,
+      478,
+      649,
+      477,
+      479,
+      476,
+      650,
+      475
+    ]
+  },
+  {
+    "file": "LOVE-Bloom-bloom.mp4",
+    "bytes": 15443112,
+    "frames": 464,
+    "fps": 60,
+    "seconds": 7.733333,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "1b24975e70eac2bb1e605814c60ea501cac61ce082c8a7c9ea78e4d69fc5a43b",
+    "audio_identical_to": null,
+    "luma_range": [
+      34.2,
+      237.83
+    ],
+    "largest_frame_changes": [
+      238,
+      239,
+      240,
+      237,
+      187,
+      188,
+      186,
+      189,
+      190,
+      236
+    ]
+  },
+  {
+    "file": "LOVE-Bloom-gap.mp4",
+    "bytes": 17343446,
+    "frames": 369,
+    "fps": 60,
+    "seconds": 6.15,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "5bc182fb0fe06a6f4c1a8a82b2cee5747fe79419965841164c049ce0fbfef361",
+    "audio_identical_to": null,
+    "luma_range": [
+      31.95,
+      97.57
+    ],
+    "largest_frame_changes": [
+      178,
+      231,
+      230,
+      38,
+      232,
+      39,
+      350,
+      349,
+      37,
+      229
+    ]
+  },
+  {
+    "file": "compare.mp4",
+    "bytes": 87085232,
+    "frames": 2658,
+    "fps": 60,
+    "seconds": 44.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1088x1224",
+    "audio": "aac",
+    "audio_packet_sha256": "a35156a88d6085b1436410d51c05080d5e61dfbb583d8ed43bfafa7a1b58730d",
+    "audio_identical_to": "../Rush/LOVE-Rush.mp4",
+    "luma_range": [
+      20.05,
+      237.96
+    ],
+    "largest_frame_changes": [
+      1090,
+      1091,
+      2009,
+      2008,
+      2602,
+      1089,
+      1772,
+      1773,
+      2007,
+      2600
+    ]
+  }
+]

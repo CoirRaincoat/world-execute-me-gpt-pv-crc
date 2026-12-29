@@ -1,0 +1,6 @@
+file r0.mp4
+duration 14.76666667
+file r1.mp4
+duration 14.76666667
+file r2.mp4
+duration 14.76666667

@@ -1,0 +1,88 @@
+{
+  "output": "LOVE-Pleat.mp4",
+  "source": "LOVE-Glyph.mp4",
+  "source_sha256": "0f7eaa59854457bd3271753cb3261011641d05ecd28ed051791b965117e016a2",
+  "bytes": 230046935,
+  "sha256": "684307c459a027de5ed262c6ca1499047c98910b06963e8566b4f1766fbbd829",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    461,
+    493,
+    529,
+    572,
+    626,
+    657,
+    689,
+    726
+  ],
+  "edited_ranges_half_open": [
+    [
+      461,
+      572
+    ],
+    [
+      626,
+      726
+    ]
+  ],
+  "rendered_segments": [
+    [
+      461,
+      493
+    ],
+    [
+      493,
+      529
+    ],
+    [
+      529,
+      572
+    ],
+    [
+      626,
+      657
+    ],
+    [
+      657,
+      689
+    ],
+    [
+      689,
+      726
+    ]
+  ],
+  "rendered_packets": 211,
+  "preserved_ranges_half_open": [
+    [
+      0,
+      461
+    ],
+    [
+      572,
+      626
+    ],
+    [
+      726,
+      4449
+    ]
+  ],
+  "preserved_packets_identical": 4238,
+  "split_packets_identical": 54,
+  "changed_video_packets": 211,
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

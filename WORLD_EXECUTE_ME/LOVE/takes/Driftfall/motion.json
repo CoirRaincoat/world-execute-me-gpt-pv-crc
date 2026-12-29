@@ -1,0 +1,42 @@
+{
+  "Lilt": {
+    "i783-879": {
+      "endpoint_displacement_px": 37.79,
+      "minimum_4frame_displacement_px": 0.0,
+      "travelled_px": 192.6,
+      "minimum_step_px": 0.0
+    },
+    "i846-877": {
+      "endpoint_displacement_px": 0.06,
+      "minimum_4frame_displacement_px": 0.0,
+      "travelled_px": 0.2,
+      "minimum_step_px": 0.0
+    },
+    "i858-879": {
+      "endpoint_displacement_px": 0.1,
+      "minimum_4frame_displacement_px": 0.0,
+      "travelled_px": 0.12,
+      "minimum_step_px": 0.0
+    }
+  },
+  "Driftfall": {
+    "i783-879": {
+      "endpoint_displacement_px": 26.96,
+      "minimum_4frame_displacement_px": 7.06,
+      "travelled_px": 395.66,
+      "minimum_step_px": 1.72
+    },
+    "i846-877": {
+      "endpoint_displacement_px": 124.66,
+      "minimum_4frame_displacement_px": 13.17,
+      "travelled_px": 125.48,
+      "minimum_step_px": 3.27
+    },
+    "i858-879": {
+      "endpoint_displacement_px": 89.1,
+      "minimum_4frame_displacement_px": 15.11,
+      "travelled_px": 89.49,
+      "minimum_step_px": 3.55
+    }
+  }
+}

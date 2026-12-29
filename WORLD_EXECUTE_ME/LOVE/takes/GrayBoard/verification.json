@@ -1,0 +1,33 @@
+{
+  "file": "LOVE-Gray-Board.mp4",
+  "bytes": 129047768,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "limit_zoom_unchanged_ranges_inclusive": [
+    [
+      0,
+      1533
+    ],
+    [
+      1651,
+      2657
+    ]
+  ],
+  "reencoded_inclusive": [
+    1534,
+    1650
+  ],
+  "sin_unchanged": true,
+  "excerpt_frames": 308,
+  "excerpt_audio_offset_at_16k": 0,
+  "video_packet_payloads_and_times_match": true,
+  "board_decoded_yuv_sha256": "d512ab392570a3e203fa84655b60304b1e9e647ceecd77ee3ee779d4c553b70f",
+  "limit_zoom_audio_payloads_and_times_match": true,
+  "limit_zoom_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

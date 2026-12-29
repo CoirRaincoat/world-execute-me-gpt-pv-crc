@@ -1,0 +1,194 @@
+{
+  "fps": 60,
+  "screenPx": [
+    1920,
+    1080
+  ],
+  "minimumSwing": {
+    "D": 10,
+    "yawDeg": 0.25,
+    "pitchDeg": 0.25,
+    "rollDeg": 0.25,
+    "xPx": 2,
+    "yPx": 2
+  },
+  "windows": [
+    {
+      "framesInclusive": [
+        904,
+        1052
+      ],
+      "elapsedSeconds": 2.467,
+      "Drift": {
+        "rotationDeg": 182.252,
+        "focusPathPx": 1675.334,
+        "travel": {
+          "D": 3649.741,
+          "yawDeg": 157.81,
+          "pitchDeg": 54.452,
+          "rollDeg": 49.329
+        },
+        "rawReversals": {
+          "D": 2,
+          "yawDeg": 2,
+          "pitchDeg": 5,
+          "rollDeg": 4,
+          "xPx": 4,
+          "yPx": 5
+        },
+        "filteredReversals": {
+          "D": 2,
+          "yawDeg": 2,
+          "pitchDeg": 3,
+          "rollDeg": 4,
+          "xPx": 4,
+          "yPx": 5
+        }
+      },
+      "Largo": {
+        "rotationDeg": 24.71,
+        "focusPathPx": 445.181,
+        "travel": {
+          "D": 1578.58,
+          "yawDeg": 21.276,
+          "pitchDeg": 10.256,
+          "rollDeg": 4.183
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 2
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        934,
+        1052
+      ],
+      "elapsedSeconds": 1.967,
+      "Drift": {
+        "rotationDeg": 139.492,
+        "focusPathPx": 1101.943,
+        "travel": {
+          "D": 1959.058,
+          "yawDeg": 127.13,
+          "pitchDeg": 31.794,
+          "rollDeg": 33.47
+        },
+        "rawReversals": {
+          "D": 2,
+          "yawDeg": 1,
+          "pitchDeg": 4,
+          "rollDeg": 3,
+          "xPx": 3,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 1,
+          "yawDeg": 1,
+          "pitchDeg": 2,
+          "rollDeg": 3,
+          "xPx": 3,
+          "yPx": 3
+        }
+      },
+      "Largo": {
+        "rotationDeg": 21.994,
+        "focusPathPx": 162.96,
+        "travel": {
+          "D": 1232.157,
+          "yawDeg": 19.104,
+          "pitchDeg": 9.023,
+          "rollDeg": 3.04
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 2
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 1
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        1008,
+        1052
+      ],
+      "elapsedSeconds": 0.733,
+      "Drift": {
+        "rotationDeg": 4.14,
+        "focusPathPx": 57.954,
+        "travel": {
+          "D": 115.709,
+          "yawDeg": 3.57,
+          "pitchDeg": 1.142,
+          "rollDeg": 1.506
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 2,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 1
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 1
+        }
+      },
+      "Largo": {
+        "rotationDeg": 5.487,
+        "focusPathPx": 21.521,
+        "travel": {
+          "D": 113.78,
+          "yawDeg": 5.004,
+          "pitchDeg": 1.393,
+          "rollDeg": 0.81
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 1
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        }
+      }
+    }
+  ]
+}

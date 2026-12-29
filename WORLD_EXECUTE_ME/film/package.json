@@ -1,0 +1,9 @@
+{
+  "name": "one-turn-behind-film",
+  "private": true,
+  "version": "1.0.0",
+  "description": "晚一圈的你 | world.execute(me); full-length fan PV",
+  "engines": { "node": ">=20" },
+  "scripts": { "render": "node src/render.cjs all", "join": "node src/render.cjs join" },
+  "dependencies": { "@napi-rs/canvas": "0.1.100" }
+}

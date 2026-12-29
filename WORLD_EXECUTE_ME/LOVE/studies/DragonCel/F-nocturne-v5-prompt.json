@@ -1,0 +1,8 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "referenced_image_paths": [
+    "F-nocturne-v4.png"
+  ],
+  "transparent_background": true,
+  "prompt": "Edit this exact image. On this full transparent portrait, change the angle of her little raised hand very slightly at the wrist. This is a tightly localized adjustment in the upper left. Please keep this beautiful hand's current FIVE distinct finger silhouettes exactly: four staggered softly rounded tips and the separate short thumb. Pivot just the hand CLOCKWISE about 13 degrees around the gold cuff. As a result all fingertips move a bit UP and to the RIGHT, closer to her face. Shorten the horizontal reach about 17%, foreshorten with depth. Let the fingers curl more upright, loosely cupped, as though gently sheltering a snowflake. Keep the four long fingertips visible as a staggered gentle sequence, with the little finger curled closer than its neighbor. The thumb stays short and relaxed. Soft edges and restrained muted lilac highlights on the deep purple silhouette as before. Keep the wrist aligned naturally. Leave empty transparent air in the palm.\n\nThe whole rest of the image is already FINAL. Keep the gold wrist cuff in exactly the same location, and do not change the bent arm, hanging sleeve, shoulder, pose, camera angle, hair, six-loop white knot with hexagon center, horns, red heart pendant, wing membranes, gold jewelry, scale pattern, dress folds, shoes or tail. Match the same cool midnight ink violet and lavender cel illustration. Preserve exact full length, position, silhouette and margins of this 2:3 portrait. A single character head to toe on a genuinely transparent background. No shadows, glowing effects, text, props or detail insets."
+}

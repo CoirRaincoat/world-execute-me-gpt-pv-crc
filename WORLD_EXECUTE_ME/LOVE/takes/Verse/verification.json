@@ -1,0 +1,125 @@
+{
+  "output": "LOVE-Verse.mp4",
+  "source": "LOVE-Inlay.mp4",
+  "source_sha256": "51d81150a3ea44ccb47199f6eff8355c31e75f166f7af936be60eccb8b45889f",
+  "bytes": 238109467,
+  "sha256": "9a674cfa78bd4cb27dd5573c4ba3cf1c89407eca9f5ca7b9c9950b6365c8d413",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    0,
+    320,
+    536,
+    904,
+    1766,
+    2000,
+    2216,
+    2439,
+    2666,
+    2883,
+    3105,
+    3355,
+    3532,
+    3769,
+    3990,
+    4228,
+    4449
+  ],
+  "edited_ranges_half_open": [
+    [
+      0,
+      904
+    ],
+    [
+      1766,
+      4449
+    ]
+  ],
+  "rendered_segments": [
+    [
+      0,
+      320
+    ],
+    [
+      320,
+      536
+    ],
+    [
+      536,
+      904
+    ],
+    [
+      1766,
+      2000
+    ],
+    [
+      2000,
+      2216
+    ],
+    [
+      2216,
+      2439
+    ],
+    [
+      2439,
+      2666
+    ],
+    [
+      2666,
+      2883
+    ],
+    [
+      2883,
+      3105
+    ],
+    [
+      3105,
+      3355
+    ],
+    [
+      3355,
+      3532
+    ],
+    [
+      3532,
+      3769
+    ],
+    [
+      3769,
+      3990
+    ],
+    [
+      3990,
+      4228
+    ],
+    [
+      4228,
+      4449
+    ]
+  ],
+  "rendered_packets": 3587,
+  "preserved_ranges_half_open": [
+    [
+      904,
+      1766
+    ]
+  ],
+  "preserved_packets_identical": 862,
+  "changed_video_packets": 3587,
+  "aac_priming_samples": 1024,
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

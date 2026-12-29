@@ -1,0 +1,253 @@
+{
+  "fps": 60,
+  "screenPx": [
+    1920,
+    1080
+  ],
+  "minimumSwing": {
+    "D": 10,
+    "yawDeg": 0.25,
+    "pitchDeg": 0.25,
+    "rollDeg": 0.25,
+    "xPx": 2,
+    "yPx": 2
+  },
+  "windows": [
+    {
+      "framesInclusive": [
+        904,
+        942
+      ],
+      "elapsedSeconds": 0.633,
+      "Parallax": {
+        "rotationDeg": 16.72,
+        "focusPathPx": 278.18,
+        "travel": {
+          "D": 468.254,
+          "yawDeg": 14.475,
+          "pitchDeg": 6.56,
+          "rollDeg": 3.508
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 1,
+          "xPx": 0,
+          "yPx": 2
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 2
+        }
+      },
+      "Transit": {
+        "rotationDeg": 64.79,
+        "focusPathPx": 623.43,
+        "travel": {
+          "D": 518.309,
+          "yawDeg": 62.051,
+          "pitchDeg": 12.099,
+          "rollDeg": 4.584
+        },
+        "rawReversals": {
+          "D": 1,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 0,
+          "yPx": 2
+        },
+        "filteredReversals": {
+          "D": 1,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 0,
+          "yPx": 2
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        942,
+        1000
+      ],
+      "elapsedSeconds": 0.967,
+      "Parallax": {
+        "rotationDeg": 47.08,
+        "focusPathPx": 319.32,
+        "travel": {
+          "D": 600.779,
+          "yawDeg": 43.967,
+          "pitchDeg": 14.664,
+          "rollDeg": 5.187
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 1
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 0
+        }
+      },
+      "Transit": {
+        "rotationDeg": 58.441,
+        "focusPathPx": 529.279,
+        "travel": {
+          "D": 1307.778,
+          "yawDeg": 49.599,
+          "pitchDeg": 26.522,
+          "rollDeg": 5.202
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        904,
+        1045
+      ],
+      "elapsedSeconds": 2.35,
+      "Parallax": {
+        "rotationDeg": 76.05,
+        "focusPathPx": 671.935,
+        "travel": {
+          "D": 1477.947,
+          "yawDeg": 70.364,
+          "pitchDeg": 24.018,
+          "rollDeg": 9.388
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 2,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        }
+      },
+      "Transit": {
+        "rotationDeg": 135.641,
+        "focusPathPx": 1248.028,
+        "travel": {
+          "D": 2269.927,
+          "yawDeg": 123.42,
+          "pitchDeg": 42.383,
+          "rollDeg": 10.416
+        },
+        "rawReversals": {
+          "D": 1,
+          "yawDeg": 1,
+          "pitchDeg": 3,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 1,
+          "yawDeg": 1,
+          "pitchDeg": 2,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        1000,
+        1099
+      ],
+      "elapsedSeconds": 1.65,
+      "Parallax": {
+        "rotationDeg": 13.878,
+        "focusPathPx": 105.638,
+        "travel": {
+          "D": 744.377,
+          "yawDeg": 13.084,
+          "pitchDeg": 3.858,
+          "rollDeg": 0.93
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 0
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        }
+      },
+      "Transit": {
+        "rotationDeg": 14.039,
+        "focusPathPx": 126.522,
+        "travel": {
+          "D": 779.303,
+          "yawDeg": 12.932,
+          "pitchDeg": 4.825,
+          "rollDeg": 0.869
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 1
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 1
+        }
+      }
+    }
+  ]
+}

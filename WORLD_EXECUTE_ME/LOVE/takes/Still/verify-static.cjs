@@ -1,0 +1,23 @@
+'use strict'
+const {createCanvas}=require('@napi-rs/canvas')
+const {createHash}=require('node:crypto')
+const divinity=require('./divinity.cjs')
+const {environment}=require('../Genesis/atlas.cjs')
+const {clock}=require('../Refract/paint.cjs')
+const roll=require('./spin.cjs')
+const assert=require('node:assert/strict')
+const ctx=createCanvas(1920,1080).getContext('2d')
+const digest=()=>createHash('sha256').update(divinity.portraitRGBA()).digest('hex')
+const first=digest()
+for(let f=640;f<886;f++){
+  ctx.setTransform(1.2,0,0,1.2,0,0)
+  ctx.clearRect(0,0,1600,900)
+  clock(2658+f)
+  divinity(ctx,f,environment(f))
+  assert.equal(digest(),first,'Changed portrait at '+f)
+}
+assert.equal(roll(824),0)
+assert.ok(Math.abs(roll(920)-Math.PI*2)<1e-9)
+assert.ok(Math.abs(roll(887)+roll(885)-2*roll(886))<.003)
+console.log('Portrait invariant for all 246 frames',first)
+console.log('Degrees at exit',roll(886)*180/Math.PI)

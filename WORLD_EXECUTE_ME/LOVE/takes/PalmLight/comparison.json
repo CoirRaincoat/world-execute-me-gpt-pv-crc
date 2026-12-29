@@ -1,0 +1,40 @@
+{
+  "reference": "LOVE-Orison.mp4",
+  "candidate": "LOVE-PalmLight.mp4",
+  "clip_frame_0_local_f": 151,
+  "edit_clip_frames_inclusive": [
+    324,
+    712
+  ],
+  "aac_packets": [
+    569,
+    569
+  ],
+  "aac_payloads_identical": true,
+  "aac_timing_and_config_identical": true,
+  "duration_seconds": [
+    13.166666666666666,
+    13.166666666666666
+  ],
+  "decoded_frames": [
+    790,
+    790
+  ],
+  "fps": 60,
+  "bad_pts_stream_and_clip_frame": [],
+  "exact_head_frames": 324,
+  "head_frames": 324,
+  "exact_tail_frames": 77,
+  "tail_frames": 77,
+  "boundary_yuv_mae_by_local_f": {},
+  "unexpected_clip_frames": [],
+  "changed_edit_frames": 374,
+  "core_luma_mae_by_local_f": {
+    "550": 19.05213,
+    "620": 20.19864,
+    "665": 21.94113,
+    "704": 22.13442
+  },
+  "errors": [],
+  "passed": true
+}

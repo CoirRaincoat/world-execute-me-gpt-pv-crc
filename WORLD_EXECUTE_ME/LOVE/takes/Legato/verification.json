@@ -1,0 +1,66 @@
+{
+  "output": "LOVE-Legato.mp4",
+  "bytes": 228669744,
+  "sha256": "28dcc2a5c457d1c64b611d92e97b7c1e99954913bb1a3a2c4fa5015939073d13",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    0,
+    55,
+    110,
+    165,
+    218,
+    268,
+    323,
+    378,
+    431,
+    493,
+    545,
+    596,
+    648,
+    696,
+    750,
+    810,
+    1357,
+    1791
+  ],
+  "opening_source": "cache/cuts.json",
+  "opening_packets": 810,
+  "opening_packets_identical_to_source": true,
+  "cadence_video_packets_unchanged_from_810": 3639,
+  "cadence_audio_unchanged": true,
+  "transit_range": [
+    810,
+    1357
+  ],
+  "transit_packets_identical": 547,
+  "iris_tail_range": [
+    1357,
+    4449
+  ],
+  "iris_tail_packets_identical": 3092,
+  "original_demo": "LOVE-Demo.mp4",
+  "original_demo_sha256": "faa9b571f70151d68c2114243819745c655ee9d08cbbe3918010fdbb75d919a4",
+  "original_demo_range": [
+    1791,
+    4449
+  ],
+  "original_demo_packets_identical": 2658,
+  "changed_video_packets_vs_iris": 1181,
+  "audio_source": "LOVE-Iris.mp4",
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

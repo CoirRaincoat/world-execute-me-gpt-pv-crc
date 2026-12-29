@@ -1,0 +1,20 @@
+{
+  "views": [
+    "source",
+    "A",
+    "B",
+    "C"
+  ],
+  "frames": 145,
+  "fps": 60,
+  "seconds": 2.4166666666666665,
+  "frame_range_half_open": [
+    1300,
+    1445
+  ],
+  "samples_per_channel": 106575,
+  "decoded_audio_identical": true,
+  "audio_packets_identical": true,
+  "sha256": "d304b7b9c91a409d49c20884b7f9dcae76694784b2c62e35ae3f14849fd30a32",
+  "stereo_f32le_sha256": "71c1c79942ee235a7646991b19ce314fdf99287ebd01beb9c997db46f0617641"
+}

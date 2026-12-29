@@ -1,0 +1,37 @@
+{
+  "file": "LOVE-Phase-Ease.mp4",
+  "bytes": 132087195,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "unchanged_inclusive": [
+    [
+      0,
+      370
+    ],
+    [
+      473,
+      2657
+    ]
+  ],
+  "reencoded_inclusive": [
+    [
+      371,
+      472
+    ]
+  ],
+  "all_three_contacts_unchanged": true,
+  "excerpt_frames": 276,
+  "excerpt_audio_offset_at_16k": 0,
+  "video_packet_payloads_and_times_match": true,
+  "shots_decoded_yuv_sha256": [
+    "8ba79bfbdd05329778a7f7bbc6d90605b8eb0f543618c07f8f2faa74dc5578e1"
+  ],
+  "phase_link_audio_payloads_and_times_match": true,
+  "phase_link_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

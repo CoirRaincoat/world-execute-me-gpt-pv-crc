@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "referenced_image_paths": [
+    "F-nocturne-v2.png",
+    "F-nocturne-v6-arm.png"
+  ],
+  "transparent_background": true,
+  "prompt": "Final clean-up of an existing finished full-length anime silhouette. Give me the exact same FULL BODY character as image 1 on a transparent background. A tiny in-place retouch of the pinky fingertip and the thumb on her raised hand only. IMAGE 1 has the right delicate hand gesture. Preserve image 1's precise palm position and upward angle. The outside pinky is hidden. Suggest its tip beside the ring finger with its own small rounded scallop in the silhouette. Use image 2 to understand the count of the fingers only. Keep the softly cupped compact silhouette of the hand in image 1. Keep the graceful narrow proportions of those fingers, overlapping, gently rising and naturally staggered in height. Four readable fingertips and a separated, delicate short thumb with an easy smooth curve. A small, relaxed, feminine hand, lit only with restrained narrow violet accents along the finger shapes. Soften the bend at the tip of the thumb slightly and keep the hollow of her palm open and empty. All fingers still angled up-left, do not widen the silhouette, do not hook any tips. Stay entirely within the original bounds of image 1's hand. The thumb should remain on the right. Do not touch the cuff or arm.\n\nPreserve the rest of IMAGE 1 exactly, same profile turned completely away, eyes and nose hidden, same 2 horns, white woven 6-loop knot hairpin with hexagonal hole at center, red crystal heart, same fine gold accents, hand silhouette, shoulder line, sleeve, tail, wings, hair, ankle-length dress, feet, silhouette and composition. Deep cool dark ink violets. Use a 2:3 full length transparent portrait of one isolated figure at the exact scale and margins of image 1. No closeup, no additional content, shadows or effects."
+}

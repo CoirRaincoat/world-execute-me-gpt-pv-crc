@@ -1,0 +1,63 @@
+{
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "lead": 1791,
+  "identical_video_packets": 2658,
+  "previous_audio_identical": true,
+  "previous_preserved": [
+    [
+      323,
+      477
+    ],
+    [
+      1045,
+      1180
+    ],
+    [
+      1525,
+      4449
+    ]
+  ],
+  "excerpt_frames": 2013,
+  "duration_excerpt": 33.55,
+  "decoded": true,
+  "music_delay_samples": 332,
+  "peak_dbfs": -1.7186224460601807,
+  "audio_alignment": {
+    "demo_0s": {
+      "samples": 0,
+      "correlation": 0.9995683
+    },
+    "demo_10s": {
+      "samples": 0,
+      "correlation": 0.9998383
+    },
+    "demo_25s": {
+      "samples": 0,
+      "correlation": 0.9998939
+    },
+    "demo_40s": {
+      "samples": 0,
+      "correlation": 0.9991738
+    },
+    "source_0s": {
+      "samples": 0,
+      "correlation": 0.9999283
+    },
+    "source_14s": {
+      "samples": 0,
+      "correlation": 0.9999932
+    },
+    "source_23s": {
+      "samples": 0,
+      "correlation": 0.9998691
+    },
+    "source_29s": {
+      "samples": 0,
+      "correlation": 0.9998439
+    }
+  },
+  "video_mb": 228.16903,
+  "original_sha256": "faa9b571f70151d68c2114243819745c655ee9d08cbbe3918010fdbb75d919a4"
+}

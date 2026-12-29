@@ -1,0 +1,50 @@
+{
+  "output": "LOVE-Transit.mp4",
+  "bytes": 229317757,
+  "sha256": "5772496970b7af17f79ee22bb7b9f1c3a45cd31c15ffe5cd29a80974d83fa776",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    0,
+    810,
+    1357,
+    1791
+  ],
+  "opening_source": "LOVE-Iris.mp4",
+  "opening_packets": 810,
+  "opening_packets_identical_to_source": true,
+  "transit_range": [
+    810,
+    1357
+  ],
+  "transit_packets_identical": 547,
+  "iris_tail_range": [
+    1357,
+    4449
+  ],
+  "iris_tail_packets_identical": 3092,
+  "original_demo": "LOVE-Demo.mp4",
+  "original_demo_sha256": "faa9b571f70151d68c2114243819745c655ee9d08cbbe3918010fdbb75d919a4",
+  "original_demo_range": [
+    1791,
+    4449
+  ],
+  "original_demo_packets_identical": 2658,
+  "changed_video_packets_vs_iris": 371,
+  "audio_source": "LOVE-Iris.mp4",
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

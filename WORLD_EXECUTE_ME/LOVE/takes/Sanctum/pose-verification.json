@@ -1,0 +1,16 @@
+{
+  "drawing": "left",
+  "frames": [
+    475,
+    840
+  ],
+  "posesChecked": 366,
+  "maxPosePx": 0.0001661773880784297,
+  "contact": [
+    658,
+    705
+  ],
+  "contactFrames": 48,
+  "maxRimPx": 0.00009633504021020948,
+  "maxStarPx": 0.0000963350403455676
+}

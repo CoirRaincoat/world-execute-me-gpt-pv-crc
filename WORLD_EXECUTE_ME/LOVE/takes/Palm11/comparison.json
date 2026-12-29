@@ -1,0 +1,50 @@
+{
+  "reference": "LOVE-Palm10.mp4",
+  "candidate": "LOVE-Palm11.mp4",
+  "clip_frame_0_local_f": 151,
+  "edit_clip_frames_inclusive": [
+    251,
+    640
+  ],
+  "aac_packets": [
+    569,
+    569
+  ],
+  "aac_payloads_identical": true,
+  "aac_timing_and_config_identical": true,
+  "duration_seconds": [
+    13.166666666666666,
+    13.166666666666666
+  ],
+  "decoded_frames": [
+    790,
+    790
+  ],
+  "fps": 60,
+  "bad_pts_stream_and_clip_frame": [],
+  "exact_head_frames": 245,
+  "head_frames": 251,
+  "exact_tail_frames": 149,
+  "tail_frames": 149,
+  "boundary_yuv_mae_by_local_f": {
+    "396": 0.003402,
+    "397": 0.009965,
+    "398": 0.008791,
+    "399": 0.013825,
+    "400": 0.020105,
+    "401": 0.041365
+  },
+  "unexpected_clip_frames": [],
+  "changed_edit_frames": 390,
+  "core_luma_mae_by_local_f": {
+    "460": 46.52425,
+    "500": 41.42299,
+    "556": 37.01377,
+    "595": 41.00004,
+    "640": 27.58786,
+    "680": 24.63044,
+    "730": 28.67452
+  },
+  "errors": [],
+  "passed": true
+}

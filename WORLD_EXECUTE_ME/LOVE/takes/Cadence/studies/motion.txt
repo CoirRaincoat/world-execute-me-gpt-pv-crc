@@ -1,0 +1,29 @@
+Gray frame differences at 256x144, units of 1/255. Both outputs share all AAC packets and video F810 onwards.
+LOVE-Transit.mp4: minimum frame brightness 16.35, maximum 238.47
+F011–023 | mean  1.470 | peak  3.034 at F023
+F036–054 | mean 12.931 | peak 14.820 at F048
+F073–080 | mean 21.133 | peak 22.932 at F073
+F240–267 | mean  0.989 | peak  4.442 at F267
+F281–300 | mean 10.936 | peak 20.017 at F291
+F304–323 | mean  0.059 | peak  0.155 at F304
+F392–405 | mean  0.598 | peak  1.526 at F405
+F406–433 | mean  1.558 | peak  2.093 at F411
+F493–512 | mean  2.558 | peak  4.290 at F511
+F646–675 | mean 16.694 | peak 41.399 at F668
+F677–695 | mean  9.173 | peak 11.928 at F688
+F787–803 | mean  1.543 | peak  1.961 at F803
+F806–814 | mean  2.674 | peak  3.226 at F810
+LOVE-Cadence.mp4: minimum frame brightness 16.35, maximum 238.47
+F011–023 | mean  1.390 | peak  2.396 at F016
+F036–054 | mean 13.240 | peak 20.050 at F046
+F073–080 | mean 17.717 | peak 21.911 at F073
+F240–267 | mean  1.029 | peak  4.260 at F267
+F281–300 | mean 10.938 | peak 27.731 at F289
+F304–323 | mean  0.331 | peak  1.380 at F323
+F392–405 | mean  0.416 | peak  2.233 at F405
+F406–433 | mean  1.630 | peak  2.772 at F407
+F493–512 | mean  2.165 | peak  5.780 at F512
+F646–675 | mean 14.374 | peak 42.496 at F656
+F677–695 | mean  8.515 | peak  9.608 at F683
+F787–803 | mean  1.615 | peak  1.996 at F792
+F806–814 | mean  2.632 | peak  3.081 at F810

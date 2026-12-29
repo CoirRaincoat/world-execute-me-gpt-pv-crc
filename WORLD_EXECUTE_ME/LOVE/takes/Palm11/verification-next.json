@@ -1,0 +1,164 @@
+{
+  "output": "LOVE-Palm11-next.mp4",
+  "start_frame": 5191,
+  "end_frame_exclusive": 8021,
+  "frames": 2830,
+  "fps": 60,
+  "decoded_frames": 2830,
+  "duration": 47.166666666666664,
+  "bytes": 124365389,
+  "sha256": "07afd721aca0595253ecdd025766a8a2508e5b8c78784ebc4466af9b6fd50fb6",
+  "format": "1920x1080 H.264 yuv420p faststart AAC stereo 44100",
+  "faststart": true,
+  "matching_original_packets": 2285,
+  "matching_rendered_packets": 545,
+  "verified_video_packets": 2830,
+  "samples": 2080050,
+  "music_in_sample": 3815053,
+  "source_audio_delay_samples": 332,
+  "audio_fields": [
+    "correlation",
+    "residual_samples",
+    "relative_gain_dB"
+  ],
+  "audio_sync": {
+    "5206": [
+      0.999968,
+      0,
+      -2.808
+    ],
+    "5210": [
+      0.999966,
+      0,
+      -2.808
+    ],
+    "5335": [
+      0.999935,
+      0,
+      -2.816
+    ],
+    "5485": [
+      0.999922,
+      0,
+      -2.811
+    ],
+    "5830": [
+      0.999997,
+      0,
+      -2.802
+    ],
+    "6194": [
+      0.999987,
+      0,
+      -2.807
+    ],
+    "6610": [
+      0.999957,
+      0,
+      -2.809
+    ],
+    "7080": [
+      0.999962,
+      0,
+      -2.806
+    ],
+    "7400": [
+      0.999977,
+      0,
+      -2.808
+    ],
+    "7720": [
+      0.999963,
+      0,
+      -2.806
+    ],
+    "7965": [
+      0.999957,
+      0,
+      -2.807
+    ],
+    "7997": [
+      0.999915,
+      0,
+      -2.816
+    ],
+    "7476": [
+      0.999976,
+      0,
+      -2.809
+    ],
+    "7510": [
+      0.999917,
+      0,
+      -2.813
+    ],
+    "7604": [
+      0.999966,
+      0,
+      -2.808
+    ],
+    "7738": [
+      0.999914,
+      0,
+      -2.812
+    ],
+    "7791": [
+      0.999928,
+      0,
+      -2.818
+    ],
+    "7872": [
+      0.999899,
+      0,
+      -2.817
+    ],
+    "7948": [
+      0.999963,
+      0,
+      -2.809
+    ]
+  },
+  "low_contrast_frames": [],
+  "copied_parts": [
+    [
+      5191,
+      7476,
+      "LOVE-Palm09-next.mp4",
+      0
+    ],
+    [
+      7476,
+      8021,
+      "LOVE-Palm11.mp4",
+      245
+    ]
+  ],
+  "luma_delta_at_joins": {
+    "7476": 3.963
+  },
+  "highest_luma_change_frames": {
+    "5371": 13.863,
+    "5372": 13.769,
+    "5368": 13.686,
+    "5369": 13.612,
+    "5370": 13.56,
+    "5373": 13.541,
+    "5367": 13.459,
+    "5366": 13.447,
+    "5365": 13.365,
+    "5374": 13.293,
+    "5364": 13.209,
+    "5375": 13.125
+  },
+  "audio_source": "LOVE-Palm09-next.mp4",
+  "identical_audio_packets": 2033,
+  "aac_timing_config_and_trimming_identical": true,
+  "short_frame_zero_in_song": 7231,
+  "short_frame_range": [
+    245,
+    790
+  ],
+  "matching_relay_prefix_frames": 144,
+  "palm09_overlap_verified": true,
+  "transcoded_frames": 0
+}

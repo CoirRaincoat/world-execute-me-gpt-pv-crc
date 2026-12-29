@@ -1,0 +1,148 @@
+{
+  "file": "output/World_Execute_Me.mp4",
+  "input_samples": 9345084,
+  "decoded_samples": 9345084,
+  "audio_peak_dbfs": -0.716,
+  "checks": [
+    {
+      "second": 2.0,
+      "offset_samples": 0,
+      "correlation": 0.99991
+    },
+    {
+      "second": 19.0,
+      "offset_samples": 0,
+      "correlation": 0.999879
+    },
+    {
+      "second": 57.0,
+      "offset_samples": 0,
+      "correlation": 0.99995
+    },
+    {
+      "second": 85.0,
+      "offset_samples": 0,
+      "correlation": 0.999995
+    },
+    {
+      "second": 113.0,
+      "offset_samples": 0,
+      "correlation": 0.999907
+    },
+    {
+      "second": 155.0,
+      "offset_samples": 0,
+      "correlation": 0.999914
+    },
+    {
+      "second": 180.0,
+      "offset_samples": 0,
+      "correlation": 0.999816
+    },
+    {
+      "second": 204.0,
+      "offset_samples": 0,
+      "correlation": 0.999939
+    }
+  ],
+  "frames": 6358,
+  "dark_inside": [],
+  "largest_transitions": [
+    [
+      77.867,
+      70.484
+    ],
+    [
+      92.633,
+      66.817
+    ],
+    [
+      85.233,
+      56.172
+    ],
+    [
+      74.167,
+      37.657
+    ],
+    [
+      162.767,
+      23.147
+    ],
+    [
+      172.067,
+      23.09
+    ],
+    [
+      166.367,
+      22.686
+    ],
+    [
+      77.567,
+      22.361
+    ],
+    [
+      77.6,
+      22.086
+    ],
+    [
+      77.533,
+      21.98
+    ],
+    [
+      77.633,
+      21.846
+    ],
+    [
+      77.5,
+      21.78
+    ],
+    [
+      125.833,
+      21.731
+    ],
+    [
+      77.667,
+      21.636
+    ],
+    [
+      77.467,
+      21.567
+    ],
+    [
+      77.433,
+      21.235
+    ],
+    [
+      77.4,
+      20.923
+    ],
+    [
+      77.7,
+      20.712
+    ],
+    [
+      77.367,
+      20.404
+    ],
+    [
+      59.367,
+      20.078
+    ],
+    [
+      77.733,
+      20.012
+    ],
+    [
+      77.333,
+      19.854
+    ]
+  ],
+  "static_windows": [],
+  "timebase": "1/30000",
+  "steps": [
+    1000
+  ],
+  "first_pts": 0,
+  "last_pts": 6357000,
+  "ok": true
+}

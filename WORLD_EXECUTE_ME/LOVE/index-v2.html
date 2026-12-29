@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOVE　/　未发送　·　Mili — world.execute(me);</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f19;color:#f8f7f2;font:16px/1.84 'Microsoft YaHei',sans-serif}
+.wrap{width:min(1320px,90vw);margin:auto}a{color:inherit;text-decoration-color:#8563fa;text-underline-offset:5px}a:hover{color:#ac93ff}
+header,footer,.wide{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{font:15px/1.5 Consolas,monospace;padding:23px 0;color:#c3b5ff;border-bottom:1px solid #ffffff30}
+header strong{color:white;font-size:19px}i{display:inline-block;background:#ff572b;width:8px;height:17px;margin:0 0 -2px 5px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.2}h1{font:bold clamp(35px,3.9vw,60px)/1.25 'Microsoft YaHei',sans-serif;letter-spacing:.05em;margin:12px 0 22px}h2{font-size:32px;margin:10px 0 24px}
+.mono,time{font:15px/1.5 Consolas,monospace;letter-spacing:.04em;color:#c3b5ff}
+.hero{display:grid;grid-template-columns:28fr 65fr;gap:7%;align-items:center;padding:48px 0 30px}
+.hero p{font-size:17px;margin-bottom:22px;color:#e3e0ed}video{width:100%;aspect-ratio:16/9;background:#100f19;display:block}
+.meta{margin-top:12px;font:14px/1.6 Consolas,monospace;color:#c3b5ff}.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:12px 0 48px}
+button{font:15px/1.6 'Microsoft YaHei',sans-serif;background:transparent;color:inherit;border:0;padding:0;text-align:left;cursor:pointer}
+button:hover,button:focus-visible{color:#c3b5ff}button img{display:block;width:100%;margin:0 0 10px;border-bottom:3px solid transparent}
+button:hover img,button:focus-visible img{border-color:#ff572b}button .mono{margin-right:12px;font-size:13px}
+article{background:#f8f7f2;color:#100f19;padding:60px 0}article .mono,time{color:#5f3ccf}
+.beat{display:grid;grid-template-columns:16% 22% 1fr;border-top:1px solid #100f192f;gap:2%;padding:20px 0;align-items:baseline}
+.beat h3{font-size:19px}.beat p{font-size:16px}.note{font-size:14px;opacity:.76;margin-top:16px}
+.production{padding:52px 0 44px}.production p{max-width:68em;color:#d6d2e3;margin-top:12px;font-size:15px}
+footer{border-top:1px solid #ffffff30;border-bottom:0}
+.experiment{display:grid;grid-template-columns:1.8fr 1fr;align-items:center;gap:6%;border-top:1px solid #ffffff30;padding:40px 0 58px}
+.experiment canvas{width:100%;display:block;aspect-ratio:16/9;cursor:ew-resize;touch-action:pan-y}
+.experiment h2{font-size:clamp(24px,2.28vw,34px);margin-bottom:14px}
+.experiment p{color:#d6d2e3;max-width:29em;font-size:15px}
+#angle{display:block;width:100%;margin:14px 0 8px;accent-color:#c3b5ff;cursor:ew-resize}
+#degree{font:22px Consolas,monospace;color:#f8f7f2}
+.experiment .wide{gap:8px}.experiment button{color:#c3b5ff;font-size:14px;padding:6px 0}
+.experiment button:hover{color:white}.experiment label{font-size:14px}
+@media(max-width:850px){.experiment{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:30px 0}.experiment p{max-width:100%}}
+@media(max-width:850px){.hero{display:block;padding:28px 0}.hero video{margin-top:26px}.strip{grid-template-columns:1fr 1fr;gap:14px}.beat{display:block}.beat h3{margin:5px 0}.beat p{font-size:15px}
+article{padding:36px 0}header,footer{gap:5px;font-size:13px}h2{font-size:26px}}
+</style>
+<div class="wrap">
+<header><strong>LOVE<i></i></strong><span>Mili　/　world.execute(me);</span></header>
+<section class="hero"><div>
+<div class="mono">GPT　×　LOVE</div>
+<h1>未发送</h1>
+<p>她把一句话藏在自己的影子里。转过九十度，你才读得出来。</p>
+<div class="mono">STUDY 02　/　32 BEATS　/　14.77 s</div></div>
+<div><video controls playsinline id="pv" src="LOVE-GPT-v2.mp4" poster="frames/v2/profile.png" preload="metadata" aria-label="LOVE 未发送，GPT 龙娘第二版配乐试剪"></video>
+<div class="wide meta"><span>动态概念样片　/　1080p 60 fps</span><a href="LOVE-GPT-v2.mp4">打开视频 ↗</a></div></div>
+</section>
+<nav class="strip" aria-label="跳到样片段落">
+<button data-b="0"><img src="frames/v2/profile.png" alt="一束等距曲线在剪影周围弯曲"><span class="mono">00:00.0</span>绕流</button>
+<button data-b="8"><img src="frames/v2/heart.png" alt="发饰上的六条带子解成曲线心形"><span class="mono">00:03.7</span>解结</button>
+<button data-b="16"><img src="frames/v2/wings.png" alt="V 的笔画成为翅膀骨架"><span class="mono">00:07.4</span>折翼</button>
+<button data-b="24"><img src="frames/v2/slices.png" alt="剪影沿深度切成四十六片"><span class="mono">00:11.1</span>转面</button>
+</nav></div>
+<section class="wrap experiment">
+<div><canvas id="slices" width="1920" height="1080" aria-label="龙娘与 LOVE 的动态双向投影"></canvas>
+<input id="angle" type="range" min="0" max="90" step="0.1" value="35" aria-label="投影角度">
+<div class="wide"><button data-angle="0">0°　剪影</button><button data-angle="45">45°　切面</button><button data-angle="90">90°　LOVE</button></div></div>
+<div><div class="wide"><label class="mono" for="angle">PROJECTION　/　46 SLICES</label><output id="degree" for="angle">35°</output></div>
+<h2>从另一面，读出她的话</h2>
+<p>左右拖动画面或滑块，看看最后一个镜头。每一片的正面取自龙娘的轮廓，深度由字母的笔画决定。转到一半时，龙角、长发和字母间的空隙会同时出现。</p></div>
+</section>
+<article><div class="wrap"><div class="mono">FULL TRACK　/　03′31.91″</div>
+<h2>让形状替她说话</h2>
+<div class="beat"><time>00:00 – 00:15</time><h3>L　坐标原点</h3><p>黑场只有一根输入光标。它向下拉长，折向右边，变成坐标轴。远处出现一个橙点。镜头沿刻度飞行，拐过直角，第一次看见 L。</p></div>
+<div class="beat"><time>00:15 – 00:45</time><h3>O　等距线</h3><p>坐标轴复制出一列平行线，撞上一个看不见的边界。最靠里的线先绕过角尖，再沿着发梢拐弯。等观众认出轮廓，银白的剪影才显现。镜头追着耳坠摆向圆形发结。</p></div>
+<div class="beat"><time>00:45 – 01:14</time><h3>V　六股丝带</h3><p>发结解开，六股丝带在前后两层交错穿行。在一个短暂的角度，三对弧线合成心形。上半部逐渐绷直，留下 V。重音落下，笔画从中间折开，翼骨撑开翼膜，翼尖掠过镜头。</p></div>
+<div class="beat"><time>01:14 – 01:43</time><h3>E　三次推演</h3><p>同一次振翅分成三条时间带。第一条正放，第二条倒放，第三条停在翼尖碰到边框的瞬间。翼尖把三条横线拉到同一根竖轴上，拼成 E。观众已经见过四个字母，还没看见它们连成词。</p></div>
+<div class="beat"><time>01:43 – 02:06</time><h3>第二次展开</h3><p>复用第一次展开的机位。翼骨仍然精准移动，身体却停在半空。每走完一次循环，她就少一部分。先是耳坠不再摆动，再是长发变成等间距的采样线。</p></div>
+<div class="beat"><time>02:06 – 02:28</time><h3>无限次试算</h3><p>三条时间带增殖成整面波形。每个格子都保留橙色终点，所有路线走到最后，落点完全相同。留一拍空白，观众第一次有机会看清画面重复了什么。</p></div>
+<div class="beat"><time>02:28 – 02:58</time><h3>执行</h3><p>每次运算都把她的轮廓沿深度再分出几片。镜头在切面之间穿行，能看到空隙一会儿像翼膜，一会儿像字母的笔画。最后一次振翅把整组切面推到正对镜头的位置。</p></div>
+<div class="beat"><time>02:58 – 03:32</time><h3>未发送</h3><p>画面回到第一次出现的侧脸。她保持不动，观察角度缓慢转过九十度。四十六片剪影在视线中排成 LOVE。光标在 E 后面闪动。最后一次闪烁后切黑。</p></div>
+<p class="note">以上为整曲分镜，时间取整。试剪使用工程内录音约 00:44.612 至 00:59.378，将开场绕流、发结、展翼和结尾的双向投影集中在 32 拍内。三条时间带、重复推演和穿越切面的长镜头仍在规划中。</p>
+</div></article>
+<div class="wrap">
+<section class="production"><div class="mono">DESIGN NOTES</div>
+<h2>把表演交给发梢、耳坠和翼尖</h2>
+<p>面部只保留没有五官的白色剪影。银白和淡紫属于她，深墨色给留白，橙色标记当前的运算位置。角色参考本地 GPT 龙娘图集里署名 ZipZipPipe 的《白翼礼服》和《白龙娘与小云团》。本版镜头全部由代码绘制。</p>
+<p>曲目为 Mili《world.execute(me);》。样片从当前工程的本地专辑录音截取 32 拍，保持原速，降低 2.8 dB 并做短淡入淡出。未合成或替换音乐。</p>
+</section>
+<footer><a href="frames/v2/storyboard.jpg">查看十格分镜 ↗</a><a href="index-v1.html">对照第一版 ↗</a><a href="src/sequence-v2.cjs">查看动画源码 ↗</a></footer>
+</div>
+<script src="projection.js"></script>
+<script>
+const pv=document.getElementById('pv')
+for(const button of document.querySelectorAll('button[data-b]'))button.addEventListener('click',()=>{
+ pv.currentTime=Number(button.dataset.b)*60/130
+ pv.play().catch(()=>pv.focus())
+ if(pv.getBoundingClientRect().top<0||innerWidth<851)pv.scrollIntoView({block:'center'})
+})
+</script>
+</html>

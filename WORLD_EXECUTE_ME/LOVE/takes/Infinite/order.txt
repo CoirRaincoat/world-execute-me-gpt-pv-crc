@@ -1,0 +1,14 @@
+file '../C1-silhouette/segment0.mp4'
+duration 5.6166666667
+file '../C1-silhouette/segment1.mp4'
+duration 6.1500000000
+file 'segment2.mp4'
+duration 1.4166666667
+file 'segment3.mp4'
+duration 0.6666666667
+file 'segment4.mp4'
+duration 0.2000000000
+file 'segment5.mp4'
+duration 0.2000000000
+file 'segment6.mp4'
+duration 0.5166666667

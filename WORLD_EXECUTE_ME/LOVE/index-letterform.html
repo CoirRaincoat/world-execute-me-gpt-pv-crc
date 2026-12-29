@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOVE / Unsent · Letterform · Mili — world.execute(me);</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f19;color:#f8f7f2;font:16px/1.84 'Microsoft YaHei',sans-serif}
+.wrap{width:min(1320px,90vw);margin:auto}a{color:inherit;text-decoration-color:#8563fa;text-underline-offset:5px}a:hover{color:#ac93ff}
+header,footer,.wide{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{font:15px/1.5 Consolas,monospace;padding:23px 0;color:#c3b5ff;border-bottom:1px solid #ffffff30}
+header strong{color:white;font-size:19px}i{display:inline-block;background:#ff572b;width:8px;height:17px;margin:0 0 -2px 5px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.2}h1{font:bold clamp(35px,3.9vw,60px)/1.25 'Microsoft YaHei',sans-serif;letter-spacing:.05em;margin:12px 0 22px}h2{font-size:32px;margin:10px 0 24px}
+.mono,time{font:15px/1.5 Consolas,monospace;letter-spacing:.04em;color:#c3b5ff}
+.hero{display:grid;grid-template-columns:28fr 65fr;gap:7%;align-items:center;padding:48px 0 30px}
+.hero p{font-size:17px;margin-bottom:22px;color:#e3e0ed}video{width:100%;aspect-ratio:16/9;background:#100f19;display:block}
+.meta{margin-top:12px;font:14px/1.6 Consolas,monospace;color:#c3b5ff}.strip{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:18px;padding:12px 0 48px}
+button{font:15px/1.6 'Microsoft YaHei',sans-serif;background:transparent;color:inherit;border:0;padding:0;text-align:left;cursor:pointer}
+button:hover,button:focus-visible{color:#c3b5ff}button img{display:block;width:100%;margin:0 0 10px;border-bottom:3px solid transparent}
+button:hover img,button:focus-visible img{border-color:#ff572b}button .mono{margin-right:12px;font-size:13px}
+article{background:#f8f7f2;color:#100f19;padding:60px 0}article .mono,time{color:#5f3ccf}
+.beat{display:grid;grid-template-columns:18% 20% 1fr;border-top:1px solid #100f192f;gap:2%;padding:20px 0;align-items:baseline}
+.beat h3{font-size:19px}.beat p{font-size:16px}.note{font-size:14px;opacity:.76;margin-top:16px}
+.production{padding:52px 0 44px}.production p{max-width:68em;color:#d6d2e3;margin-top:12px;font-size:15px}
+footer{border-top:1px solid #ffffff30;border-bottom:0}
+.cut{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}.cut button{font:14px Consolas,'Microsoft YaHei',monospace;padding:6px 0;color:#c3b5ff;border-bottom:2px solid transparent}#rate{padding:5px 8px;border:1px solid #564a85;border-radius:5px}#rate[aria-pressed=true]{background:#45336e;color:white;border-color:#b49dfb}.cut button[aria-pressed=true]{color:white;border-color:#ff572b}
+.strip button[aria-current] img{border-color:#ff572b}.strip button[aria-current] .mono{color:#ff8569}
+.hero>div:last-child{min-width:0}.meta{gap:10px}.strip button{min-width:0;grid-column:span 5;align-self:start}.strip button:nth-child(-n+5){grid-column:span 4}.strip img{aspect-ratio:16/9}
+.cut [data-cut="phrase"]{color:#ff9a7f}.cut [data-cut="phrase"]::before{content:"▶";font-size:11px;margin-right:6px}
+.cut button:hover,.cut button:focus-visible{color:#fff}.hero .tip{font-size:14px;color:#c3b5ff;line-height:1.6;margin:13px 0 0}
+@media(max-width:1050px){.strip button .mono{display:block}.beat{grid-template-columns:22% 20% 1fr}}
+@media(max-width:850px){.hero{display:block;padding:28px 0}.hero video{margin-top:26px}.strip{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.strip button,.strip button:nth-child(-n+5){grid-column:span 3}.strip button:nth-child(-n+3){grid-column:span 2}.beat{display:block}.beat h3{margin:5px 0}.beat p{font-size:15px}
+article{padding:36px 0}header,footer{gap:5px;font-size:13px}h2{font-size:26px}}
+@media(max-width:480px){.strip button{font-size:14px}.strip button .mono{font-size:12px;margin:0}.strip{gap:16px 10px}.cut{column-gap:12px}}
+@media(min-width:851px){.strip button:nth-child(-n+5){grid-column:span 5}}
+@media(max-width:850px){.strip button:nth-child(-n+3){grid-column:span 3}}
+
+body{font-family:Calibri,Arial,sans-serif}
+.hero{grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:5%}
+.hero .mono{font:14px/1.65 Consolas,monospace}
+h1{font:italic clamp(54px,6vw,84px)/1.12 Georgia,serif;letter-spacing:-.025em;color:#ffb48b}
+.hero p{font:20px/1.42 Calibri,Arial,sans-serif}
+.strip button{font:17px/1.42 Calibri,Arial,sans-serif}
+.strip .mono{font-size:13px}
+header strong{letter-spacing:.12em}
+header span{font-size:14px}
+.strip button[aria-current]{color:#ffb48b}
+.tip kbd{color:#fcf7ed;font:15px Consolas,monospace}
+.cut button{font:15px/1.4 Consolas,monospace}
+@media(max-width:850px){.hero p{font-size:17px}.hero{display:block}.hero h1{margin:5px 0 8px}}
+</style>
+<div class="wrap">
+<header><strong>LOVE<i></i></strong><span>Mili　/　world.execute(me);</span></header>
+<section class="hero">
+<div>
+<div class="mono">LETTERFORM　/　EN</div>
+<h1>Unsent</h1>
+<p>She learned to predict the word <em>you</em>. Finding you was harder.</p>
+<div class="mono">01:14.15　/　1080p · 60 fps</div>
+</div>
+<div>
+<video controls playsinline id="pv" src="takes/Letterform/LOVE-Letterform.mp4" poster="takes/Letterform/studies/player/poster.jpg" preload="metadata" aria-label="Unsent, English"></video>
+<div class="wide meta"><div class="cut" role="group" aria-label="Compare versions">
+<button data-cut="full" aria-pressed="true">English</button>
+<button data-cut="prev" aria-pressed="false">Previous · EN + ZH</button>
+<button type="button" id="rate" aria-pressed="false" title="Half speed">½ speed</button>
+</div><a id="direct" href="takes/Letterform/LOVE-Letterform.mp4">Open video ↗</a></div>
+<p class="tip">Press <kbd>V</kbd> to compare at the current frame. Step through with <kbd>,</kbd> and <kbd>.</kbd></p>
+</div></section>
+<nav class="strip" aria-label="Chapters">
+<button data-frame="0"><img src="takes/Letterform/studies/player/23.jpg" alt=""><span class="mono">00:00.00</span>Power</button>
+<button data-frame="109"><img src="takes/Letterform/studies/player/172.jpg" alt=""><span class="mono">00:01.82</span>Circuit</button>
+<button data-frame="316"><img src="takes/Letterform/studies/player/367.jpg" alt=""><span class="mono">00:05.27</span>Objects</button>
+<button data-frame="450"><img src="takes/Letterform/studies/player/627.jpg" alt=""><span class="mono">00:07.50</span>Weights</button>
+<button data-frame="904"><img src="takes/Letterform/studies/player/1042.jpg" alt=""><span class="mono">00:15.07</span>Interlude</button>
+<button data-frame="1787"><img src="takes/Letterform/studies/player/1845.jpg" alt=""><span class="mono">00:29.78</span>Nearest points</button>
+<button data-frame="2008"><img src="takes/Letterform/studies/player/2060.jpg" alt=""><span class="mono">00:33.47</span>An open circle</button>
+<button data-frame="2229"><img src="takes/Letterform/studies/player/2293.jpg" alt=""><span class="mono">00:37.15</span>Sine and slope</button>
+<button data-frame="2450"><img src="takes/Letterform/studies/player/2605.jpg" alt=""><span class="mono">00:40.83</span>The limit</button>
+<button data-frame="2672"><img src="takes/Letterform/studies/player/2844.jpg" alt=""><span class="mono">00:44.53</span>Current</button>
+<button data-frame="3114"><img src="takes/Letterform/studies/player/3221.jpg" alt=""><span class="mono">00:51.90</span>Time dial</button>
+<button data-frame="3335"><img src="takes/Letterform/studies/player/3405.jpg" alt=""><span class="mono">00:55.58</span>Union</button>
+<button data-frame="3555"><img src="takes/Letterform/studies/player/3582.jpg" alt=""><span class="mono">00:59.25</span>Two conditions</button>
+<button data-frame="3778"><img src="takes/Letterform/studies/player/3866.jpg" alt=""><span class="mono">01:02.97</span>Reflection</button>
+<button data-frame="3999"><img src="takes/Letterform/studies/player/4156.jpg" alt=""><span class="mono">01:06.65</span>Depth test</button>
+<button data-frame="4219"><img src="takes/Letterform/studies/player/4418.jpg" alt=""><span class="mono">01:10.32</span>Recursion</button>
+</nav>
+<footer><a href="takes/Letterform/LOVE-Letterform.mp4">Film ↗</a>
+<a href="takes/Letterform/LOVE-Letterform.en.srt" download>English SRT ↓</a>
+<a href="takes/Inlay/LOVE-Inlay.mp4">Without lyrics ↗</a>
+<a href="index-ligature.html">Previous cut ↗</a>
+</footer>
+</div>
+<script>
+const pv=document.getElementById('pv')
+const speed=document.getElementById('rate')
+const direct=document.getElementById('direct')
+const chapters=Array.from(document.querySelectorAll('[data-frame]'))
+const versions=Array.from(document.querySelectorAll('[data-cut]'))
+const fps=60, intro=1791
+const cover='takes/Letterform/studies/player/poster.jpg'
+// Source, poster, first frame on the full timeline, number of frames.
+const cuts={
+ full:['takes/Letterform/LOVE-Letterform.mp4',cover,0,4449],
+ prev:['takes/Ligature/LOVE-Ligature.mp4',cover,0,4449],
+
+}
+let active='full',pending=null
+const rate=()=>speed.getAttribute('aria-pressed')==='true'?0.5:1
+function position(){
+ const [,,start,length]=cuts[active]
+ // At playback end currentTime is one frame beyond the final picture.
+ return start+Math.min(length-1,Math.floor((pending?.when??pv.currentTime)*fps+.001))
+}
+function markChapter(){
+ const f=position()
+ const at=chapters.filter(b=>Number(b.dataset.frame)<=f).pop()
+ chapters.forEach(b=>b===at?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))
+}
+function seek(when,play){
+ pv.playbackRate=rate()
+ pv.currentTime=when
+ markChapter()
+ if(play)pv.play().catch(()=>pv.focus())
+ else pv.pause()
+}
+function go(id,frame,play){
+ const [source,poster,start,length]=cuts[id]
+ const local=frame-start
+ // Seek just inside the chosen frame to avoid rounding down at a 60 fps boundary.
+ const when=local>0&&local<length ? (local+.2)/fps : 0
+ if(id===active&&pv.readyState>0&&!pending){
+   seek(when,play)
+   return
+ }
+ const changed=id!==active
+ active=id
+ pending={when,play}
+ markChapter()
+ if(!changed)return
+ versions.forEach(b=>{
+   const selected=b.dataset.cut===id
+   b.setAttribute('aria-pressed',String(selected))
+   if(selected)pv.setAttribute('aria-label','Unsent, '+b.textContent)
+ })
+ pv.pause()
+ pv.poster=poster
+ direct.href=pv.src=source
+}
+function compare(id){
+ if(id===active)return
+ go(id,position(),pending?.play??!pv.paused)
+}
+pv.addEventListener('loadedmetadata',()=>{
+ if(!pending||pv.currentSrc!==pv.src)return
+ const {when,play}=pending
+ pending=null
+ seek(when,play)
+})
+for(const event of ['timeupdate','seeked'])pv.addEventListener(event,markChapter)
+markChapter()
+speed.addEventListener('click',()=>{
+ speed.setAttribute('aria-pressed',String(rate()===1))
+ pv.defaultPlaybackRate=pv.playbackRate=rate()
+})
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return
+ if(e.code==='KeyV'&&!e.repeat)compare(active==='prev'?'full':'prev')
+ if(!['Comma','Period'].includes(e.code)||pending||pv.readyState===0)return
+ e.preventDefault()
+ const end=cuts[active][3]-1
+ const f=position()-cuts[active][2]+(e.code==='Comma'?-1:1)
+ seek((Math.max(0,Math.min(end,f))+.2)/fps,false)
+})
+for(const btn of versions)btn.addEventListener('click',()=>compare(btn.dataset.cut))
+for(const button of chapters)button.addEventListener('click',()=>{
+ const frame=Number(button.dataset.frame)
+ const id=active
+ go(id,frame,true)
+ if(pv.getBoundingClientRect().top<0||innerWidth<851)pv.scrollIntoView({block:'center'})
+})
+</script>
+</html>

@@ -1,0 +1,188 @@
+[
+  {
+    "file": "Axis-A.mp4",
+    "bytes": 4877489,
+    "frames": 228,
+    "fps": 60,
+    "seconds": 3.8,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "8fd75ee6b49e867b7e90c935c3f0cba4086a95556c35e20a82b48fc716cfdd44",
+    "audio_identical_to": null,
+    "luma_range": [
+      20.42,
+      96.56
+    ],
+    "largest_frame_changes": [
+      225,
+      224,
+      226,
+      223,
+      222,
+      227,
+      221,
+      220,
+      58,
+      57
+    ]
+  },
+  {
+    "file": "Axis-B.mp4",
+    "bytes": 5470791,
+    "frames": 228,
+    "fps": 60,
+    "seconds": 3.8,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "8fd75ee6b49e867b7e90c935c3f0cba4086a95556c35e20a82b48fc716cfdd44",
+    "audio_identical_to": "Axis-A.mp4",
+    "luma_range": [
+      20.42,
+      96.55
+    ],
+    "largest_frame_changes": [
+      225,
+      224,
+      226,
+      223,
+      222,
+      227,
+      221,
+      220,
+      58,
+      57
+    ]
+  },
+  {
+    "file": "Axis-C.mp4",
+    "bytes": 5512789,
+    "frames": 228,
+    "fps": 60,
+    "seconds": 3.8,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "8fd75ee6b49e867b7e90c935c3f0cba4086a95556c35e20a82b48fc716cfdd44",
+    "audio_identical_to": "Axis-A.mp4",
+    "luma_range": [
+      20.42,
+      96.55
+    ],
+    "largest_frame_changes": [
+      225,
+      224,
+      226,
+      223,
+      222,
+      227,
+      221,
+      220,
+      58,
+      57
+    ]
+  },
+  {
+    "file": "Axes-compare.mp4",
+    "bytes": 9178136,
+    "frames": 228,
+    "fps": 60,
+    "seconds": 3.8,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "8fd75ee6b49e867b7e90c935c3f0cba4086a95556c35e20a82b48fc716cfdd44",
+    "audio_identical_to": "Axis-A.mp4",
+    "luma_range": [
+      20.52,
+      96.66
+    ],
+    "largest_frame_changes": [
+      225,
+      224,
+      226,
+      223,
+      227,
+      222,
+      221,
+      220,
+      58,
+      57
+    ]
+  },
+  {
+    "file": "Sin-rhythm.mp4",
+    "bytes": 6303899,
+    "frames": 258,
+    "fps": 60,
+    "seconds": 4.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "47343b3b59f24c731d698bedb9ac9f2961bb8a13be8b355283b78d89e1ec1368",
+    "audio_identical_to": null,
+    "luma_range": [
+      21.16,
+      40.64
+    ],
+    "largest_frame_changes": [
+      107,
+      108,
+      109,
+      105,
+      106,
+      103,
+      104,
+      110,
+      102,
+      154
+    ]
+  },
+  {
+    "file": "Sin-compare.mp4",
+    "bytes": 5690792,
+    "frames": 258,
+    "fps": 60,
+    "seconds": 4.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1152x1296",
+    "audio": "aac",
+    "audio_packet_sha256": "47343b3b59f24c731d698bedb9ac9f2961bb8a13be8b355283b78d89e1ec1368",
+    "audio_identical_to": "Sin-rhythm.mp4",
+    "luma_range": [
+      21.84,
+      41.27
+    ],
+    "largest_frame_changes": [
+      107,
+      105,
+      108,
+      104,
+      106,
+      109,
+      103,
+      110,
+      156,
+      155
+    ]
+  }
+]

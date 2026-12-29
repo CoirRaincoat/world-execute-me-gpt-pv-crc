@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOVE · 追光　/　新旧镜头对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#110e1c;color:#fef6e6;font:15px/1.5 "Microsoft YaHei",sans-serif}
+main{width:min(93vw,1360px,calc((100vh - 190px)*1.778));min-width:min(93vw,660px);margin:0 auto}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin:16px 0}
+header{justify-content:space-between}strong{font-size:21px;letter-spacing:1px}b{color:#ff976d}i{color:#b399ff;font-style:normal}
+a{color:inherit;text-underline-offset:4px}small,time,output{color:#bdaef3;font:14px Consolas,monospace}
+button{cursor:pointer;background:none;font:inherit;border:0;border-bottom:2px solid transparent;padding:6px 0;color:#c6bdda}
+button:hover,button:focus-visible,button[aria-pressed=true],button[aria-current]{color:white;border-color:#ff9868}
+video{display:block;width:100%;aspect-ratio:16/9;background:black}nav{margin:12px 0;justify-content:space-between}
+time{padding-right:8px}footer{color:#c2b5d6;font-size:13px;justify-content:space-between;border-top:1px solid #fff2;padding-top:15px}
+#versions{display:flex;gap:20px;align-items:center}output{min-width:6em;text-align:right}
+</style>
+<main>
+<header>
+<strong><b>LOVE</b>　<i>/</i>　追光</strong>
+<div id="versions"><button aria-pressed="true" data-src="LOVE-Clerestory.mp4">D5　追光</button><button aria-pressed="false" data-src="../Lumen/LOVE-Lumen.mp4">D4　透光</button><output>00.00 s</output></div>
+</header>
+<video controls playsinline preload="auto" src="LOVE-Clerestory.mp4" aria-label="续段试片"></video>
+<nav aria-label="按场景定位">
+<button data-t="0"><time>00.0</time>拒写</button>
+<button data-t="2.5"><time>02.5</time>写入门</button>
+<button data-t="4.36"><time>04.4</time>读回</button>
+<button data-t="5.8"><time>05.8</time>掠过彩窗</button>
+<button data-t="8.35"><time>08.4</time>分光</button>
+<button data-t="11.2"><time>11.2</time>投影</button>
+<button data-t="13.55"><time>13.6</time>调用</button>
+<button data-t="15.9"><time>15.9</time>执行</button>
+</nav>
+<footer><span>点场景开始播放，切换版本保留当前时刻。暂停时按 ← → 逐帧查看。</span><a href="LOVE-Clerestory.mp4">打开新版视频 ↗</a></footer>
+</main>
+<script>
+const v=document.querySelector('video')
+const cuts=Array.from(document.querySelectorAll('[data-t]'))
+const sources=Array.from(document.querySelectorAll('[data-src]'))
+let position=0,playing=false,loading=false
+function mark(t){
+ position=t
+ document.querySelector('output').value=t.toFixed(2)+' s'
+ const c=cuts.filter(b=>+b.dataset.t<=t+.00001).pop()
+ for(const b of cuts)b.toggleAttribute('aria-current',b===c)
+}
+function go(t,play){
+ mark(Math.max(0,Math.min(t,1031/60)))
+ playing=play
+ if(loading)return
+ v.currentTime=position
+ if(play)v.play().catch(()=>{})
+}
+for(const b of cuts)b.onclick=()=>go(+b.dataset.t,true)
+v.ontimeupdate=()=>{if(!loading)mark(v.currentTime)}
+for(const b of sources)b.onclick=()=>{
+ if(b.getAttribute('aria-pressed')==='true')return
+ if(!loading){mark(v.currentTime);playing=!v.paused}
+ loading=true
+ v.pause()
+ for(const s of sources)s.setAttribute('aria-pressed',String(b===s))
+ v.onloadedmetadata=()=>{loading=false;go(position,playing)}
+ v.src=b.dataset.src
+}
+document.addEventListener('keydown',e=>{
+ if(!loading&&v.paused&&['ArrowRight','ArrowLeft'].includes(e.key)){
+  e.preventDefault()
+  go((Math.floor(v.currentTime*60+.0002)+(e.key==='ArrowRight'?1:-1))/60,false)
+ }
+})
+mark(0)
+</script>
+</html>

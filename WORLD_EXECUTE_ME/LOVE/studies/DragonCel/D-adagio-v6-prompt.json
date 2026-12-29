@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "referenced_image_paths": [
+    "D-adagio-v3-light.png",
+    "D-adagio-v2-light.png"
+  ],
+  "transparent_background": true,
+  "prompt": "Refine one small detail on the complete finished full body artwork, image 1. Maintain the whole full length rear three-quarter silhouette in image 1. Edit JUST THE FINGERTIPS of her gently upturned left hand. Keep the beautiful side-view cupped palm, wrist, little gold cuff and arm in image 1 exactly. Image 2 shows each finger separately. Draw a pose halfway between these: graceful, loose, not tightly pressed together and not fanned out vertically. Same scale as the small hand of image 1.\nShow all four slender fingers, each with a soft rounded tip, pointing diagonally toward the UPPER LEFT, gently bending at the knuckles with just a little more air between the tips than in image 1. Stagger the fingertips, each one slightly different; the softly raised middle finger highest, index extending left, ring and pinkie stepping down. Keep the fingers grouped into a gentle rising arc in perspective, NOT a claw. Relax the thumb alongside the palm, visibly nestled in front of the other four, with one short delicate gold stroke at the base. Five fingertips in total, anatomical, a soft expressive human hand. Aim for a serene sense of blessing. No pointed tips or long nails. Hand should read as part of the same solid violet silhouette.\nKeep everything outside the hand unchanged. Full image ONE single character, rear three-quarter, floating, no visible face. All of the two horns, white woven knot pin, orange-red heart drop earring, flowing hair, wings and hem, curling tail and shoes fully visible with clear space all round. Same graphic dark plum cel-shaded figure, gold trim and broad violet shapes. No added objects or effects, no inset, no text. Entire full-body transparent PNG with true alpha background, vertical 2:3."
+}

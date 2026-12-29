@@ -1,0 +1,28 @@
+{
+  "board": {
+    "reference": "LOVE-Phrase.mp4",
+    "frame_range_half_open": [
+      110,
+      320
+    ],
+    "left": "Phrase-board.mp4",
+    "right": "Inlay-board.mp4",
+    "fps": 60,
+    "seconds": 3.5,
+    "sha256": {
+      "Phrase-board.mp4": "ddc4144d0fe838835278abba36314a31987ac75749f270af47c1e5cad70ad380",
+      "Inlay-board.mp4": "134a18d3b65c56cc39f3c2f1b7bbfb69373be69bdfb58a502caa7f278dd1bd67",
+      "Board-compare.mp4": "54d0d883630d70cf7af80a780352b97dcf0154d49f33e1cd390e5d909c39726a"
+    },
+    "decoded_frames_each": 210,
+    "shot_packets_identical_to_masters": true,
+    "audio_packets_identical": true,
+    "decoded_audio_identical_for_all_cuts": true,
+    "aac_priming_samples": 2002,
+    "aac_last_duration": 704,
+    "aac_packets": 153,
+    "samples_per_channel": 154350,
+    "sample_rate": 44100,
+    "stereo_f32le_sha256": "5f33a0fa15dd0648ac3a4880d6f50026de70ce2cf88dbca27fff177e85e4d074"
+  }
+}

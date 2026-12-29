@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOVE　/　未发送　·　Mili — world.execute(me);</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f19;color:#f8f7f2;font:16px/1.84 'Microsoft YaHei',sans-serif}
+.wrap{width:min(1320px,90vw);margin:auto}a{color:inherit;text-decoration-color:#8563fa;text-underline-offset:5px}a:hover{color:#ac93ff}
+header,footer,.wide{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{font:15px/1.5 Consolas,monospace;padding:23px 0;color:#c3b5ff;border-bottom:1px solid #ffffff30}
+header strong{color:white;font-size:19px}i{display:inline-block;background:#ff572b;width:8px;height:17px;margin:0 0 -2px 5px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.2}h1{font:bold clamp(35px,3.9vw,60px)/1.25 'Microsoft YaHei',sans-serif;letter-spacing:.05em;margin:12px 0 22px}h2{font-size:32px;margin:10px 0 24px}
+.mono,time{font:15px/1.5 Consolas,monospace;letter-spacing:.04em;color:#c3b5ff}
+.hero{display:grid;grid-template-columns:28fr 65fr;gap:7%;align-items:center;padding:48px 0 30px}
+.hero p{font-size:17px;margin-bottom:22px;color:#e3e0ed}video{width:100%;aspect-ratio:16/9;background:#100f19;display:block}
+.meta{margin-top:12px;font:14px/1.6 Consolas,monospace;color:#c3b5ff}.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:12px 0 48px}
+button{font:15px/1.6 'Microsoft YaHei',sans-serif;background:transparent;color:inherit;border:0;padding:0;text-align:left;cursor:pointer}
+button:hover,button:focus-visible{color:#c3b5ff}button img{display:block;width:100%;margin:0 0 10px;border-bottom:3px solid transparent}
+button:hover img,button:focus-visible img{border-color:#ff572b}button .mono{margin-right:12px;font-size:13px}
+article{background:#f8f7f2;color:#100f19;padding:60px 0}article .mono,time{color:#5f3ccf}
+.beat{display:grid;grid-template-columns:16% 22% 1fr;border-top:1px solid #100f192f;gap:2%;padding:20px 0;align-items:baseline}
+.beat h3{font-size:19px}.beat p{font-size:16px}.note{font-size:14px;opacity:.76;margin-top:16px}
+.production{padding:52px 0 44px}.production p{max-width:68em;color:#d6d2e3;margin-top:12px;font-size:15px}
+footer{border-top:1px solid #ffffff30;border-bottom:0}
+.cut{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}.cut button{font:14px Consolas,'Microsoft YaHei',monospace;padding:6px 0;color:#c3b5ff;border-bottom:2px solid transparent}#rate{padding:5px 8px;border:1px solid #564a85;border-radius:5px}#rate[aria-pressed=true]{background:#45336e;color:white;border-color:#b49dfb}.cut button[aria-pressed=true]{color:white;border-color:#ff572b}
+.strip button[aria-current] img{border-color:#ff572b}.strip button[aria-current] .mono{color:#ff8569}
+.hero>div:last-child{min-width:0}.meta{gap:10px}.strip button{min-width:0}.strip img{aspect-ratio:16/9}
+@media(max-width:850px){.hero{display:block;padding:28px 0}.hero video{margin-top:26px}.strip{grid-template-columns:1fr 1fr;gap:14px}.beat{display:block}.beat h3{margin:5px 0}.beat p{font-size:15px}
+article{padding:36px 0}header,footer{gap:5px;font-size:13px}h2{font-size:26px}}
+</style>
+<div class="wrap">
+<header><strong>LOVE<i></i></strong><span>Mili　/　world.execute(me);</span></header>
+<section class="hero"><div>
+<div class="mono">LOVE　/　DEMO</div>
+<h1>未发送</h1>
+<p>她把坐标放大了一次又一次，直到你们看起来只隔着一线。可这颗心，究竟有没有送到？</p>
+<div class="mono">96 BEATS　/　44.30 s</div></div>
+<div><video controls playsinline id="pv" src="LOVE-Demo.mp4" poster="frames/demo/cover.jpg" preload="metadata" aria-label="未发送，完整小样"></video>
+<div class="wide meta"><div class="cut" role="group" aria-label="在同一乐句对比">
+<button data-cut="full" aria-pressed="true">完整小样</button>
+<button data-cut="sin" aria-pressed="false">正弦</button>
+<button data-cut="limit" aria-pressed="false">极限</button>
+<button data-cut="heart" aria-pressed="false">心形作图</button>
+<button data-cut="focus" aria-pressed="false">副歌</button>
+<button data-cut="prev" aria-pressed="false">上一版对照</button>
+<button type="button" id="rate" aria-pressed="false" title="半速回看动作">½ 速</button>
+</div><a id="direct" href="LOVE-Demo.mp4">1080p / 60 fps　↗</a></div></div>
+</section>
+<nav class="strip" aria-label="小样镜头位置">
+<button data-frame="0"><img src="frames/demo/point.jpg" alt="球面扫过星图，命中的点依次亮起"><span class="mono">00:00.0</span>寻找近邻</button>
+<button data-frame="209"><img src="frames/demo/circle.jpg" alt="圆周上留下相交的弦"><span class="mono">00:03.5</span>弦与圆</button>
+<button data-frame="371"><img src="takes/SinApproved/sin-entry.jpg" alt="光丝展开成螺旋，红点随圆周转上波峰"><span class="mono">00:06.2</span>正弦与切线</button>
+<button data-frame="648"><img src="frames/demo/limit.jpg" alt="坐标轴不断放大，刻度掠过红点"><span class="mono">00:10.8</span>逼近极限</button>
+<button data-frame="886"><img src="frames/demo/wave.jpg" alt="从侧面看穿过圆环的通电轨道"><span class="mono">00:14.8</span>交流与直流</button>
+<button data-frame="1089"><img src="frames/demo/medallion.jpg" alt="电流环中的侧脸"><span class="mono">00:18.2</span>轨道里的她</button>
+<button data-frame="1314"><img src="frames/demo/hover.jpg" alt="日月历盘转过纪元交界"><span class="mono">00:21.9</span>悬浮棋盘</button>
+<button data-frame="1494"><img src="takes/HeartApproved/heart.jpg" alt="两颗光点落入方格纸，合画出一颗心"><span class="mono">00:24.9</span>合而为一</button>
+<button data-frame="1772"><img src="frames/demo/night.jpg" alt="月夜里，暖光离开耳坠"><span class="mono">00:29.5</span>副歌 · 月夜</button>
+<button data-frame="2108"><img src="frames/demo/planes.jpg" alt="从侧面看见三张独立的投影"><span class="mono">00:35.1</span>副歌 · 转到侧面</button>
+<button data-frame="2215"><img src="frames/demo/gap.jpg" alt="玻璃两边的暖光与蓝紫色星光"><span class="mono">00:36.9</span>副歌 · 隔着一线</button>
+<button data-frame="2477"><img src="frames/demo/return.jpg" alt="镜头从一层层模拟画面间拉远"><span class="mono">00:41.3</span>副歌 · 无限镜像</button>
+</nav></div>
+<article><div class="wrap"><div class="mono">THREE MOVEMENTS　/　00:29.84 — 01:14.14</div>
+<h2>隔着一线</h2>
+<div class="beat"><time>00.00 — 14.77 s</time><h3>逐渐靠近</h3><p>扫描球面掠过星图，亮起的点汇成圆环。圆环拉成螺旋，镜头转到侧面，红光的轨迹显出正弦波。三次预测后，最后的波峰变成一个空心目标。坐标轴越放越大，越来越细的刻度从身旁飞过。两点之间还隔着一段距离，恰好容得下一枚开关。</p></div>
+<div class="beat"><time>14.77 — 29.53 s</time><h3>同一条轨道</h3><p>线圈里的电流从交替起伏变成贯穿圆心的直线。镜头绕到正面，圆环中浮出她的侧脸。外圈的刻度翻成棋格，日月分居两侧。两颗光点从盘面落下，浅灰方格渐渐显现。它们各画出半颗心，在心尖相遇，化作她耳边的红宝石。</p></div>
+<div class="beat"><time>29.53 — 44.30 s</time><h3>三次模拟</h3><p>暖光从耳坠出发，穿过月夜、心跳和日落。正面看，两束光重合了。转到侧面，玻璃还隔在中间。镜头继续后退，更多相似的世界在她身后展开。</p></div>
+<p class="note">「正弦」「极限」「心形作图」和「副歌」可以单独播放。按 V 可在同一拍切换版本，按逗号和句号可逐帧回看。头饰采用 <a href="https://openai.com/favicon.svg">OpenAI 标志的矢量轮廓</a>。音乐取自工程内的 Mili《world.execute(me);》原速录音。角色参考本地署名 ZipZipPipe 的 GPT 龙娘图集，以无五官剪影重绘。</p>
+</div></article>
+<div class="wrap"><section class="production"><div class="mono">FULL TRACK　/　整曲构想</div><h2>把 LOVE 留到最后</h2>
+<p>开头，暖光是等待输入的光标。它跟着一根线走，成了会移动的触点，最终留在她耳边。后半段每次重新执行，房间都会复原，只有耳坠还在。到尾声，镜头绕过她的侧影，才从切面上读出 LOVE。</p></section>
+<footer><a href="LOVE-Demo.mp4">完整小样 ↗</a><a href="takes/SinApproved/Sin-focus.mp4">正弦片段 ↗</a><a href="takes/SinApproved/Limit-focus.mp4">极限片段 ↗</a><a href="takes/HeartApproved/Heart-focus.mp4">心形作图片段 ↗</a><a href="takes/LimitZoom/Limit-Zoom-chorus.mp4">副歌片段 ↗</a><a href="index-v10.html">第十版存档 ↗</a><a href="takes/PhaseEase/wind.cjs">圆环展开 ↗</a><a href="takes/SinLinger/sin.cjs">正弦源码 ↗</a><a href="takes/PhaseLink/crest.cjs">波峰转场 ↗</a><a href="takes/LimitZoom/axis.cjs">极限源码 ↗</a><a href="takes/FallingGrid/board.cjs">作图板源码 ↗</a><a href="src/nebula10.cjs">星云光点 ↗</a></footer></div>
+<script>
+const pv=document.getElementById('pv')
+const chapters=Array.from(document.querySelectorAll('[data-frame]'))
+const versions=Array.from(document.querySelectorAll('[data-cut]'))
+const cuts={
+ full:['LOVE-Demo.mp4','frames/demo/cover.jpg',0,2658],
+ sin:['takes/SinApproved/Sin-focus.mp4','takes/SinApproved/sin-entry.jpg',342,383],
+ limit:['takes/SinApproved/Limit-focus.mp4','frames/demo/limit.jpg',648,297],
+ heart:['takes/HeartApproved/Heart-focus.mp4','takes/HeartApproved/heart.jpg',1464,308],
+ focus:['takes/LimitZoom/Limit-Zoom-chorus.mp4','frames/demo/night.jpg',1772,886],
+ prev:['takes/SinApproved/LOVE-Sin-Approved.mp4','frames/demo/cover.jpg',0,2658]
+}
+const offset=id=>cuts[id][2]/60
+let active='full',pending=null
+function go(id,when,play){
+ if(id===active&&pv.readyState>0&&!pending){
+   pv.currentTime=when
+   if(play)pv.play().catch(()=>pv.focus())
+   return
+ }
+ if(id!=='prev')latest=id
+ active=id
+ pending={when,play}
+ versions.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cut===id)))
+ pv.pause()
+ pv.poster=cuts[id][1]
+ pv.src=cuts[id][0]
+ document.getElementById('direct').href=pv.src
+}
+const speed=document.getElementById('rate')
+speed.addEventListener('click',()=>{
+ const slow=speed.getAttribute('aria-pressed')!=='true'
+ pv.defaultPlaybackRate=pv.playbackRate=slow ? 0.5 : 1
+ speed.setAttribute('aria-pressed',String(slow))
+})
+document.addEventListener('keydown',e=>{
+ if(!['Comma','Period'].includes(e.code)||e.altKey||e.ctrlKey||e.metaKey||e.isComposing||pending)return
+ e.preventDefault()
+ pv.pause()
+ const f=Math.floor(60*pv.currentTime+.00001)+(e.code==='Comma'?-1:1)
+ pv.currentTime=(Math.max(0,Math.min(cuts[active][3]-1,f))+.23)/60
+})
+let latest='full'
+document.addEventListener('keydown',e=>{
+ if(e.code!=='KeyV'||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return
+ const next=active==='prev'?latest:'prev'
+ versions.find(b=>b.dataset.cut===next).click()
+})
+for(const btn of versions)btn.addEventListener('click',()=>{
+ const id=btn.dataset.cut
+ if(id===active)return
+ const at=(pending?.when??pv.currentTime)+offset(active)
+ const local=at-offset(id)
+ const target=local>=-.001 && local<cuts[id][3]/60-.005?Math.max(local,0):0
+ go(id,target,pending?.play??!pv.paused)
+})
+pv.addEventListener('loadedmetadata',()=>{
+ if(!pending)return
+ const {when,play}=pending
+ pending=null
+ pv.playbackRate=speed.getAttribute('aria-pressed')==='true' ? 0.5 : 1
+ pv.currentTime=Math.min(when,pv.duration-.001)
+ if(play)pv.play().catch(()=>pv.focus())
+})
+pv.addEventListener('timeupdate',()=>{
+ const at=chapters.filter(b=>Number(b.dataset.frame)<=(pv.currentTime+offset(active))*60+.005).pop()
+ chapters.forEach(b=>b===at?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))
+})
+for(const button of chapters)button.addEventListener('click',()=>{
+ go('full',Number(button.dataset.frame)/60,true)
+ if(pv.getBoundingClientRect().top<0||innerWidth<851)pv.scrollIntoView({block:'center'})
+})
+</script>
+</html>

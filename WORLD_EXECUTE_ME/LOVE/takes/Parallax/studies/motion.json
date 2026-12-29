@@ -1,0 +1,203 @@
+{
+  "fps": 60,
+  "screenPx": [
+    1920,
+    1080
+  ],
+  "minimumSwing": {
+    "D": 10,
+    "yawDeg": 0.25,
+    "pitchDeg": 0.25,
+    "rollDeg": 0.25,
+    "xPx": 2,
+    "yPx": 2
+  },
+  "windows": [
+    {
+      "framesInclusive": [
+        904,
+        1000
+      ],
+      "elapsedSeconds": 1.6,
+      "Weave": {
+        "rotationDeg": 26.037,
+        "focusPathPx": 409.726,
+        "travel": {
+          "D": 1407.292,
+          "yawDeg": 22.902,
+          "pitchDeg": 11.006,
+          "rollDeg": 1.283
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 2
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 2
+        }
+      },
+      "Parallax": {
+        "rotationDeg": 63.801,
+        "focusPathPx": 597.5,
+        "travel": {
+          "D": 1069.034,
+          "yawDeg": 58.442,
+          "pitchDeg": 21.224,
+          "rollDeg": 8.695
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 2
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        904,
+        1052
+      ],
+      "elapsedSeconds": 2.467,
+      "Weave": {
+        "rotationDeg": 41.019,
+        "focusPathPx": 442.622,
+        "travel": {
+          "D": 1578.58,
+          "yawDeg": 37.745,
+          "pitchDeg": 11.801,
+          "rollDeg": 1.662
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 2
+        }
+      },
+      "Parallax": {
+        "rotationDeg": 76.437,
+        "focusPathPx": 677.999,
+        "travel": {
+          "D": 1536.927,
+          "yawDeg": 70.737,
+          "pitchDeg": 24.147,
+          "rollDeg": 9.513
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 2,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 2,
+          "xPx": 1,
+          "yPx": 3
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        1000,
+        1099
+      ],
+      "elapsedSeconds": 1.65,
+      "Weave": null,
+      "Parallax": {
+        "rotationDeg": 13.878,
+        "focusPathPx": 105.638,
+        "travel": {
+          "D": 744.377,
+          "yawDeg": 13.084,
+          "pitchDeg": 3.858,
+          "rollDeg": 0.93
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 1,
+          "xPx": 1,
+          "yPx": 0
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 1,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        }
+      }
+    },
+    {
+      "framesInclusive": [
+        1035,
+        1099
+      ],
+      "elapsedSeconds": 1.067,
+      "Weave": null,
+      "Parallax": {
+        "rotationDeg": 2.467,
+        "focusPathPx": 41.876,
+        "travel": {
+          "D": 419.702,
+          "yawDeg": 2.018,
+          "pitchDeg": 1.153,
+          "rollDeg": 0.446
+        },
+        "rawReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 1,
+          "yPx": 0
+        },
+        "filteredReversals": {
+          "D": 0,
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "rollDeg": 0,
+          "xPx": 0,
+          "yPx": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+file segment0.mp4
+duration 5.6166666667
+file segment1.mp4
+duration 6.1500000000
+file segment2.mp4
+duration 3.0000000000

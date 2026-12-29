@@ -1,0 +1,159 @@
+﻿1
+00:00:00,083 --> 00:00:01,817
+Switch on the power line
+接通电源
+
+2
+00:00:01,817 --> 00:00:03,867
+Remember to put on protection
+记得做好防护
+
+3
+00:00:03,867 --> 00:00:05,267
+Lay down your pieces
+摆好你的棋子
+
+4
+00:00:05,267 --> 00:00:07,500
+And let’s begin object creation
+让我们开始创建对象
+
+5
+00:00:07,500 --> 00:00:09,783
+Fill in my data parameters
+填入我的数据参数
+
+6
+00:00:09,783 --> 00:00:11,167
+Initialization
+初始化
+
+7
+00:00:11,167 --> 00:00:12,667
+Set up our new world
+搭起我们的新世界
+
+8
+00:00:12,667 --> 00:00:15,067
+And let’s begin the simulation
+让我们开始模拟
+
+9
+00:00:29,783 --> 00:00:31,417
+If I’m a set of points
+若我是一个点集
+
+10
+00:00:31,417 --> 00:00:33,467
+Then I will give you my dimension
+就把我的维度给你
+
+11
+00:00:33,467 --> 00:00:35,100
+If I’m a circle
+若我是一个圆
+
+12
+00:00:35,100 --> 00:00:37,150
+Then I will give you my circumference
+就把我的周长给你
+
+13
+00:00:37,150 --> 00:00:38,800
+If I’m a sine wave
+若我是一道正弦波
+
+14
+00:00:38,800 --> 00:00:40,833
+Then you can sit on all my tangents
+你可以坐上我的每条切线
+
+15
+00:00:40,833 --> 00:00:42,483
+If I approach infinity
+若我趋向无穷
+
+16
+00:00:42,483 --> 00:00:44,533
+Then you can be my limitations
+你就能成为我的极限
+
+17
+00:00:44,533 --> 00:00:45,933
+Switch my current
+切换我的电流
+
+18
+00:00:45,933 --> 00:00:48,217
+To AC, to DC, and then
+从交流到直流，然后
+
+19
+00:00:48,217 --> 00:00:49,600
+Blind my vision
+蒙住我的双眼
+
+20
+00:00:49,600 --> 00:00:51,900
+So dizzy, so dizzy, oh
+天旋地转，天旋地转，喔
+
+21
+00:00:51,900 --> 00:00:53,317
+We can travel
+我们可以穿行
+
+22
+00:00:53,317 --> 00:00:55,583
+To AD, to BC, and
+去往公元后，回到公元前
+
+23
+00:00:55,583 --> 00:00:57,017
+We can unite
+我们可以合而为一
+
+24
+00:00:57,017 --> 00:00:59,133
+So deeply, so deeply
+如此深，如此深
+
+25
+00:00:59,250 --> 00:01:01,067
+If I can, if I can
+如果我能，如果我能
+
+26
+00:01:01,067 --> 00:01:02,967
+Give you all the stimulations
+给你所有的刺激
+
+27
+00:01:02,967 --> 00:01:04,733
+Then I can, then I can
+那么我就能，我就能
+
+28
+00:01:04,733 --> 00:01:06,650
+Be your only satisfaction
+成为你唯一的满足
+
+29
+00:01:06,650 --> 00:01:08,300
+If I can make you happy
+若我能让你快乐
+
+30
+00:01:08,300 --> 00:01:10,317
+I will run the execution
+我就执行这条指令
+
+31
+00:01:10,317 --> 00:01:11,983
+Though we are trapped in this
+尽管你我被困在这场
+
+32
+00:01:11,983 --> 00:01:14,150
+Strange, strange simulation
+奇异的、奇异的模拟之中

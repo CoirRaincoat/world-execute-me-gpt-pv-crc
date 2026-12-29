@@ -1,0 +1,38 @@
+{
+  "file": "LOVE-Heart-Approved.mp4",
+  "bytes": 132087189,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "unchanged_inclusive": [
+    [
+      0,
+      1493
+    ],
+    [
+      1651,
+      2657
+    ]
+  ],
+  "copied_from_falling_grid_inclusive": [
+    [
+      1494,
+      1650
+    ]
+  ],
+  "all_three_contacts_unchanged": true,
+  "excerpt_frames": 308,
+  "excerpt_audio_offset_at_16k": {
+    "Heart-focus.mp4": 0
+  },
+  "video_packet_payloads_and_times_match": true,
+  "heart_1464_to_1771_decoded_yuv_sha256": "be41f2ff0822dbf3780abc9bbf976ed624133dad05e5be7d0ef28726153267cb",
+  "reencoded": false,
+  "previous_demo_audio_payloads_and_times_match": true,
+  "previous_demo_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

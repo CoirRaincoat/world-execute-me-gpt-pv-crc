@@ -1,0 +1,46 @@
+{
+  "file": "LOVE-Phase-Link.mp4",
+  "bytes": 131519920,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "unchanged_inclusive": [
+    [
+      0,
+      400
+    ],
+    [
+      473,
+      617
+    ],
+    [
+      695,
+      2657
+    ]
+  ],
+  "reencoded_inclusive": [
+    [
+      401,
+      472
+    ],
+    [
+      618,
+      694
+    ]
+  ],
+  "all_three_contacts_unchanged": true,
+  "excerpt_frames": 383,
+  "excerpt_audio_offset_at_16k": 0,
+  "video_packet_payloads_and_times_match": true,
+  "shots_decoded_yuv_sha256": [
+    "4e5f4203996a6f5a9defff629ccc9c5556cc03829c89a1c7690525ef2ad987d1",
+    "b0dbcb15a723242620243beb3a92a5f812183d6e88d9dc991257d12f524e50bf"
+  ],
+  "falling_grid_audio_payloads_and_times_match": true,
+  "falling_grid_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

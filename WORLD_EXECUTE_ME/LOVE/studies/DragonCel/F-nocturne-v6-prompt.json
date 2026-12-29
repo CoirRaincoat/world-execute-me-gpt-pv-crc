@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "referenced_image_paths": [
+    "F-nocturne-v1.png",
+    "F-nocturne-v4-arm.png",
+    "F-nocturne-v5-arm.png"
+  ],
+  "transparent_background": true,
+  "prompt": "Draw the in-between hand pose, precisely midway between the two provided hand positions. The output must be the ENTIRE artwork in IMAGE 1, single transparent portrait from horns to feet. IMAGE 1 is the fully approved artwork except for the hand. Images 2 and 3 show two hand positions. Leave the wrist clasp absolutely fixed at exactly the position in image 1, very carefully draw only the hand with the relaxed gesture halfway between the two. Image 2 is too flat, fingers angled too far to the left. Image 3 curls too far to the right and looks like she's gripping the air. The desired pose lies directly halfway. A light, open hollow in a palm waiting for a falling snowflake, the fingers tilt softly upward and slightly left with no hooked tips. Four softly separated slim fingertips of different heights with the pinky peeking lower, and a delicate short relaxed thumb at the right. Show all five with the hand the same small proportion as image 1 and a little shorter in perspective. Naturally foreshortened from behind her near shoulder. Avoid a stiff fan. Hand empty. Dark violet ink with fine muted lavender cel accents like image 1.\n\nKeep all details outside the hand STRICTLY identical to source image 1, especially the wrist position, cuff, draped sleeve, shoulder, pointed ear, white interwoven six-loop hairpin, horns, heart earring, two small bat wings, hair, waist knot, chain and tassel, dress, dragon tail, shoes and the cool midnight purple colors. Keep framing exactly the same. No backdrop, no light, no subjects or objects added, no design sheet, no text. 1024x1536 portrait illustration on transparent background."
+}

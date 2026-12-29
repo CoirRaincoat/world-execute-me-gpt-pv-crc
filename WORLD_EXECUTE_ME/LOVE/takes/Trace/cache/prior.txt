@@ -1,0 +1,6 @@
+file '../../../frames/v10/r0.mp4'
+duration 14.7666666667
+file '../../../frames/v10/r1.mp4'
+duration 14.7666666667
+file '../../Coast/LOVE-coast.mp4'
+duration 14.7666666667

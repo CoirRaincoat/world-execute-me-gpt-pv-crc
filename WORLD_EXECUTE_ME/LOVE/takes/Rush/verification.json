@@ -1,0 +1,164 @@
+[
+  {
+    "file": "LOVE-Rush.mp4",
+    "bytes": 125425826,
+    "frames": 2658,
+    "fps": 60,
+    "seconds": 44.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "a35156a88d6085b1436410d51c05080d5e61dfbb583d8ed43bfafa7a1b58730d",
+    "audio_identical_to": "../Runtime/LOVE-Runtime.mp4",
+    "luma_range": [
+      20.08,
+      237.83
+    ],
+    "largest_frame_changes": [
+      1090,
+      2009,
+      2008,
+      1091,
+      2602,
+      1772,
+      2007,
+      1773,
+      1089,
+      1529
+    ],
+    "cuts_mean_8bit_diff": {
+      "222": 0.512,
+      "443": 0.03,
+      "621": 2.75,
+      "665": 0.065,
+      "886": 0.009,
+      "1108": 2.732,
+      "1314": 1.023,
+      "1534": 24.074,
+      "1772": 28.891,
+      "1828": 13.936,
+      "1888": 4.655,
+      "1998": 22.314,
+      "2109": 2.95,
+      "2235": 2.199,
+      "2349": 7.542,
+      "2478": 0.159,
+      "2563": 0.932,
+      "2596": 5.826,
+      "2627": 16.123
+    },
+    "impact_markers": {
+      "1772": 28.89,
+      "1828": 13.94,
+      "1911": 3.07,
+      "1967": 2.46,
+      "1993": 2.71,
+      "2077": 0.59,
+      "2270": 3.67,
+      "2298": 6.66,
+      "2326": 4.78,
+      "2548": 17.56,
+      "2575": 11.78
+    },
+    "if_motion_peaks": {
+      "1772": 1772,
+      "1828": 1828
+    }
+  },
+  {
+    "file": "LOVE-Rush-opening.mp4",
+    "bytes": 36862437,
+    "frames": 886,
+    "fps": 60,
+    "seconds": 14.766667,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "1fb806d27a3f37a5a449dc9b818a4aca73b0bd82d761fafc0df15f64e0b45767",
+    "audio_identical_to": null,
+    "luma_range": [
+      20.08,
+      61.63
+    ],
+    "largest_frame_changes": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      74,
+      29,
+      28,
+      73,
+      80
+    ]
+  },
+  {
+    "file": "LOVE-Rush-glass.mp4",
+    "bytes": 17421505,
+    "frames": 369,
+    "fps": 60,
+    "seconds": 6.15,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "5bc182fb0fe06a6f4c1a8a82b2cee5747fe79419965841164c049ce0fbfef361",
+    "audio_identical_to": null,
+    "luma_range": [
+      31.95,
+      97.57
+    ],
+    "largest_frame_changes": [
+      178,
+      38,
+      39,
+      350,
+      349,
+      37,
+      351,
+      36,
+      40,
+      35
+    ]
+  },
+  {
+    "file": "compare.mp4",
+    "bytes": 78706664,
+    "frames": 2658,
+    "fps": 60,
+    "seconds": 44.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1088x1224",
+    "audio": "aac",
+    "audio_packet_sha256": "a35156a88d6085b1436410d51c05080d5e61dfbb583d8ed43bfafa7a1b58730d",
+    "audio_identical_to": "../Runtime/LOVE-Runtime.mp4",
+    "luma_range": [
+      19.65,
+      237.96
+    ],
+    "largest_frame_changes": [
+      1772,
+      1773,
+      1090,
+      1771,
+      1774,
+      1775,
+      1091,
+      2009,
+      1776,
+      2008
+    ]
+  }
+]

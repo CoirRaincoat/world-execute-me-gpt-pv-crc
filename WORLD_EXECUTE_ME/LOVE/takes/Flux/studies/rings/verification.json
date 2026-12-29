@@ -1,0 +1,39 @@
+{
+  "output": "LOVE-Flux.mp4",
+  "source": "LOVE-Legato.mp4",
+  "bytes": 231052339,
+  "sha256": "0e044426037b0f606da0825b730ddd08fb7bf797c233d526fad248d284214b5f",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    493,
+    545,
+    596,
+    648,
+    696,
+    750
+  ],
+  "edited_range_half_open": [
+    493,
+    750
+  ],
+  "rendered_packets": 257,
+  "prefix_packets_identical": 493,
+  "suffix_packets_identical": 3699,
+  "changed_video_packets": 233,
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}

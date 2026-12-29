@@ -1,0 +1,25 @@
+ffconcat version 1.0
+file '00-sky.mp4'
+duration 11.366666667
+file '01-meeting.mp4'
+duration 18.466666667
+file '02-question.mp4'
+duration 14.766666667
+file '03-dance.mp4'
+duration 14.766666667
+file '04-bloom.mp4'
+duration 14.800000000
+file '05-paper.mp4'
+duration 29.533333333
+file '06-absence.mp4'
+duration 22.133333333
+file '07-test.mp4'
+duration 21.700000000
+file '08-read.mp4'
+duration 7.400000000
+file '09-tunnel.mp4'
+duration 22.600000000
+file '10-choice.mp4'
+duration 14.766666667
+file '11-promise.mp4'
+duration 19.633333333

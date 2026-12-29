@@ -1,0 +1,47 @@
+{
+  "file": "LOVE-Sin-Approved.mp4",
+  "bytes": 131060281,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "unchanged_inclusive": [
+    [
+      0,
+      370
+    ],
+    [
+      473,
+      617
+    ],
+    [
+      695,
+      2657
+    ]
+  ],
+  "copied_from_phase_ease_inclusive": [
+    [
+      371,
+      472
+    ],
+    [
+      618,
+      694
+    ]
+  ],
+  "all_three_contacts_unchanged": true,
+  "excerpt_frames": 383,
+  "excerpt_audio_offset_at_16k": {
+    "Sin-focus.mp4": 0,
+    "Limit-focus.mp4": 0
+  },
+  "video_packet_payloads_and_times_match": true,
+  "sin_342_to_724_decoded_yuv_sha256": "3a8f25fa66c21ab0c088c5ec660d13c7aac906226177049d93a49c1d52fe9c3a",
+  "reencoded": false,
+  "previous_demo_audio_payloads_and_times_match": true,
+  "previous_demo_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

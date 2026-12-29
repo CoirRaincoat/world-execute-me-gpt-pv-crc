@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晚一圈的你　/　world.execute(me);　整曲 PV 提案</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#091417;--ink:#132729;--paper:#ede9dc;--milk:#f3ebd7;--hot:#ff684d;--muted:#a6b4ae;--hair:#a9c5ba38;--gold:#d2b582;--serif:Georgia,'Songti SC',SimSun,serif;--code:Consolas,'Courier New',monospace}
+body{margin:0;background:var(--bg);font:16px/1.85 'Microsoft YaHei','PingFang SC',sans-serif;color:var(--milk);-webkit-font-smoothing:antialiased}
+.wrap{width:min(1400px,90vw);margin:auto}
+header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,footer{font:14px/1.6 var(--code);padding:24px 0;letter-spacing:.06em;border-bottom:1px solid var(--hair)}
+header strong{font:20px var(--serif);letter-spacing:0}header b,i{color:var(--hot);font-style:normal}
+header small,.small{font:12px/1.7 var(--code);letter-spacing:.14em;color:var(--gold)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(40px,4.1vw,64px);line-height:1.4;letter-spacing:.03em;white-space:nowrap;margin:10px 0}
+h2{font-size:clamp(32px,3.1vw,48px);line-height:1.4;margin:6px 0 18px}h3{font-size:24px;line-height:1.5}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#9c987c}
+a:hover,button:hover,button:focus-visible{color:var(--hot)}
+.opening{display:grid;grid-template-columns:minmax(268px,30%) 1fr;gap:5%;align-items:center;padding:54px 0 46px}
+.lead{font:clamp(18px,1.39vw,22px)/1.9 var(--serif);margin:21px 0}
+.hint{font-size:14px;color:var(--muted);max-width:26em}
+.play{margin:26px 0 0;display:inline-flex;gap:16px;align-items:center;color:var(--milk);font:15px 'Microsoft YaHei',sans-serif;border:1px solid #ae956a85;padding:13px 19px;background:transparent;cursor:pointer}
+.play span:first-child{color:var(--hot);font:14px var(--code)}
+video{width:100%;background:#071113;display:block;aspect-ratio:16/9}
+figcaption{display:flex;justify-content:space-between;font:13px/1.7 var(--code);color:var(--muted);gap:8px;padding:13px 0 0}
+.chapters{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding-bottom:54px}
+.chapters button{display:block;padding:0;background:none;text-align:left;color:var(--milk);cursor:pointer;border:none;font-size:15px}
+.chapters img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-bottom:2px solid transparent}
+.chapters span{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:8px}
+.chapters em{font:13px var(--code);color:var(--gold)}
+.chapters button:hover img,.chapters [aria-current=true] img,.chapters button:focus-visible img{border-color:var(--hot)}
+.chapters button:hover,.chapters [aria-current=true]{color:var(--hot)}
+.story{background:var(--paper);color:var(--ink);padding:72px 0}
+.story .small,.story a{color:#95402c}
+.statement{display:grid;grid-template-columns:36% 1fr;gap:7%;align-items:start}
+.statement .lead{margin:0;font-size:clamp(19px,1.52vw,25px)}
+.story .hint{max-width:none;color:#505f5b;margin-top:12px}
+.story .line{margin:64px 0 25px}
+.story .line h2{margin:0;font-size:31px}
+.row{border-top:1px solid #112d303a;display:grid;grid-template-columns:15% 19% 1fr 22%;gap:3%;align-items:start;padding:24px 0}
+.row time{font:15px/2.2 var(--code);color:#894524;white-space:nowrap}
+.row p{font-size:15px}.row .note{color:#596763;font-size:14px;line-height:1.85}
+.row.peak{color:#ab301e}.row.peak p{color:var(--ink)}
+.plan{padding:72px 0 48px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.cols>div{padding-top:19px;border-top:1px solid var(--hair)}
+.cols p,.refs p{font-size:15px;color:#bac8c2;margin-top:10px}
+code{font:1em var(--code);color:#a23a20}
+.refs{padding:0 0 56px}.refs h2{font-size:29px;margin-bottom:12px}
+.refs p{max-width:80em}.refs a{color:var(--milk)}
+footer{border-top:1px solid var(--hair);border-bottom:none;font-size:13px;color:var(--muted)}
+@media(max-width:1100px){
+ .opening{gap:4%;padding:40px 0;grid-template-columns:32% 1fr}h1{font-size:3.95vw}.lead{font-size:17px;margin:14px 0}.play{margin-top:16px}
+ .row{grid-template-columns:18% 20% 1fr;gap:5px 2%}.row .note{grid-column:3}.row h3{font-size:21px}
+ .chapters{gap:10px}.chapters span{display:block}.chapters em{display:block;margin-top:4px}
+}
+@media(max-width:780px){
+ header small{font-size:10px;letter-spacing:.03em}header strong{font-size:16px}header{padding:17px 0;gap:7px}
+ .opening,.statement,.cols{display:block}.opening{padding:28px 0}h1{font-size:42px}.opening .lead,.opening .hint{max-width:none}
+ figure{margin-top:24px}.chapters{grid-template-columns:repeat(3,1fr);gap:20px 9px;padding-bottom:38px}
+ .story,.plan{padding:42px 0}.row{display:block;padding:17px 0}.row p{margin-top:6px}.row h3{display:inline;font-size:19px}
+ .row time{margin-right:14px;font-size:13px}.story .line{margin-top:38px;display:block}.story .line h2{font-size:28px}
+ .cols>div{margin-top:24px}.small{font-size:11px}.refs p{margin-top:18px}footer{flex-wrap:wrap}
+}
+@media print{body{background:white;color:#162125}.play,video{display:none}.opening{display:block}.wrap{width:95%}
+ .story{padding:20px 0}.hint,.small,.refs p,.cols p,.refs a,.chapters button,.chapters em{color:#253332}
+ .row,figure,.cols,.refs{break-inside:avoid}.row{padding:12px 0}h1{font-size:36px}.plan{padding:18px 0}}
+</style>
+<div class="wrap">
+<header><strong>Mili　/　world.execute(me)<b>;</b></strong><small>PV　·　导演提案　01</small></header>
+<main class="opening">
+ <div>
+  <div class="small">ONE TURN BEHIND</div>
+  <h1>晚一圈的你</h1>
+  <p class="lead">白笔画了半个圆。<br>过了一圈，红笔替它补完了。<br>直到有一天，白笔的手抖了一下。</p>
+  <p class="hint">精密绘图机里的双人舞。下方附整曲分镜。</p>
+  <button type="button" class="play" id="play"><span>▶</span><span>播放 30 秒概念样片</span></button>
+ </div>
+ <figure>
+  <video id="sample" preload="metadata" muted controls playsinline poster="frames/03_waltz.jpg" src="preview.mp4" aria-label="晚一圈的你，三十秒无声动态分镜"></video>
+  <figcaption><span id="caption">点选下方画面可跳转</span><span>1080p　/　30 fps　/　无声</span></figcaption>
+ </figure>
+</main>
+<nav class="chapters" aria-label="样片跳转">
+ <button data-at="0"><img src="frames/01_solo.jpg" alt="白色刻针独自划过玻璃"><span>独奏<em>00.0 s</em></span></button>
+ <button data-at="3"><img src="frames/02_reply.jpg" alt="红笔从下方接住白笔"><span>应答<em>03.0 s</em></span></button>
+ <button data-at="6"><img src="frames/03_waltz.jpg" alt="红白线叠成玫瑰窗"><span>合舞<em>06.0 s</em></span></button>
+ <button data-at="10.5"><img src="frames/04_error.jpg" alt="两边都出现了三个尖角"><span>失误<em>10.5 s</em></span></button>
+ <button data-at="16.5"><img src="frames/05_memory.jpg" alt="从侧面看见了平行的玻璃盘"><span>侧转<em>16.5 s</em></span></button>
+ <button data-at="21.5"><img src="frames/06_glass.jpg" alt="两枚笔尖相隔一块玻璃"><span>赴约<em>21.5 s</em></span></button>
+</nav>
+</div>
+<section class="story">
+<div class="wrap">
+ <div class="statement">
+  <div><div class="small">01　/　THE PREMISE</div><h2>连失误也一模一样</h2></div>
+  <div>
+   <p class="lead">红笔每次都读取白笔上一圈的笔迹，绕圆心旋转 180° 再画一遍。它能补圆，也会照搬所有的迟疑。白笔以为自己遇见了知己，后来才看懂，这台机器只存过一个人的动作。</p>
+   <p class="hint">歌名里的 execute 有两层含义。白笔每执行一次程序，就能再见对方一次。最后一次，它亲手写入一段空白，结束了这段关系。</p>
+  </div>
+ </div>
+ <div class="line"><h2>整曲分镜</h2><div class="small">02　/　专辑版约 03′32″　·　预估时间</div></div>
+ <div class="row"><time>00:00–00:16</time><h3>第一颗光点</h3><p>先看见悬在夜空的一点白光。光点落下，划开一条亮线。镜头慢慢拉远，星轨露出黄铜刻度和笔尖的倒影。</p><p class="note">保持正视。用一次落笔把尺度从天体缩成桌面仪器。</p></div>
+ <div class="row"><time>00:16–00:44</time><h3>有人接住了</h3><p>白笔从十二点走左侧，停在六点。零位经过，红笔接力沿右侧返回。再试一次，白笔故意在交接处多等一下，红笔也等了一下。</p><p class="note">先让观众觉得它体贴。每次交接都让同一颗铜螺钉掠过画面。</p></div>
+ <div class="row"><time>00:44–01:13.5</time><h3>玻璃舞厅</h3><p>跟着两道弧线穿过第一个交点。线变成花瓣，花瓣织成玫瑰窗。镜头锁住交点，整座刻度盘围着两支笔旋转，最后从正面看见完整花窗。</p><p class="note">先近后远，线条从疏到密。给完整构图留两秒，让人有时间看清。</p></div>
+ <div class="row"><time>01:13.5–01:43</time><h3>纸上的城市</h3><p>光从花窗穿过，落到米白纸面。拱形投影排成车站长廊，刻度成了柱子。白光跑过一排窗，红光在相邻的一排追。两道影子在折页处牵了一次手。</p><p class="note">全片第一次换成浅底。只拍投影，先藏住玻璃的厚度。长廊用同一段拱形反复排布。</p></div>
+ <div class="row"><time>01:43–02:05</time><h3>迟到的舞步</h3><p>重复第一次合舞的跟镜。白笔这一次突然抬起，红笔独自跳完上一轮。白笔先动了一小步，又缩了回去。下一轮，红笔把这点犹豫也演了一遍。</p><p class="note">沿用同一条运镜曲线。观众记得上次双人舞的构图，就会感到空位。</p></div>
+ <div class="row"><time>02:05–02:27.5</time><h3>两短一长</h3><p>白笔在光滑的左弧上划出两个短尖角，卡住，再拉出一个长尖角。保持全景。红笔从下向上复刻相同的错误，连卡顿都一样。</p><p class="note">让笔停，刻度继续走。尖角保持固定的先后顺序，别用水平镜像代替半圈旋转。</p></div>
+ <div class="row peak"><time>02:27.5–02:57</time><h3>转到玻璃背面</h3><p>保留这一圈的错误。用约七秒连续侧转，重叠的圆拆成一排玻璃盘。读头扫过白色尖角，铜轴亮起，右侧同步刻出红痕。再沿轴后退，整条玻璃长廊就是刚才的纸上车站。</p><p class="note">全片第一次看见纵深。只在此刻露出 <code>read(turn - 1)</code>。后续密集段用相邻盘片依次遮挡切镜。</p></div>
+ <div class="row"><time>02:57–03:26</time><h3>提前去等你</h3><p>白笔画完最后一个左半圆，抬起，笔尖熄灭。它不再绕圈追赶，而是直接穿过圆心，回到十二点等候。红笔仍在回放。两支笔终于准时抵达同一点。</p><p class="note">复用第二段机位。白笔抬起后没有新的笔迹可读，观众会比红笔先知道这是最后一次。</p></div>
+ <div class="row"><time>03:26–03:32</time><h3>一层玻璃</h3><p>完整的圆停留一瞬。镜头偏开几度，两枚针尖隔着玻璃，各自映出对方的光。零位再次经过，这次没有人落笔。片名出现在圆心，最后只留一枚朱红分号。</p><p class="note">让机器继续空转。以开场那一粒光收尾，不再加解释性字幕。</p></div>
+ <p class="hint">上表按<a href="https://music.amazon.com/tracks/B01LWZNK4P">《Miracle Milk》专辑版时长</a>与<a href="https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/main/docs/HOW_IT_WORKS.md">公开同人制作时间表</a>划分创作区间。尚未用目标音源校准。30 秒样片压缩展示关键动作，纸面车站、长廊追镜、最后的分号留给正片。</p>
+</div>
+</section>
+<div class="wrap">
+<section class="plan">
+ <div class="small">03　/　PRODUCTION</div><h2>把动作写进程序</h2>
+ <div class="cols">
+  <div><h3>一份轨迹，两种表演</h3><p>逐时刻保存白笔的坐标和落笔状态，包含停顿。红笔往前取一圈，以圆心为原点，将横纵坐标同时取反。刻度转一周是一次读写周期，笔尖可以只走半圆。重复花纹来自过往笔迹的叠印。</p></div>
+  <div><h3>先排动作，再排剪辑</h3><p>拿到指定音源后先定三处重心，分别为首次成圆、侧转开始和最后会合。低频推动轴和闸门，短促音色给划痕与反光，长音留给镜头行进。人声留出呼吸，字幕如需提供可做独立轨道。</p></div>
+  <div><h3>让观众提前猜到结局</h3><p>先做“停笔测试”和连续侧转的低精度版本。第一次看能发现红笔模仿失误，第二次能认出开头的伏笔，再做玻璃反射和投影。盘面可用 Canvas 绘制，侧转和穿廊用三维相机，最后逐帧输出。</p></div>
+ </div>
+</section>
+<section class="refs">
+ <h2>参考作品与取舍</h2>
+ <p><a href="https://projectmili.com/miracle-milk-en/">Mili · Miracle Milk 限定版装帧</a>　透明外套与哑光歌词卡启发了两层材质。让玻璃上的笔迹在纸上投出另一座城市。</p>
+ <p><a href="https://www.labiennale.org/en/cinema/2021/venice-vr-expanded/worldexecute-me">威尼斯双年展 · World.Execute (Me)</a>　创作者用 GPU 着色器处理动画和时间，并把分手体验写进作品。这里用一圈延迟来表现误解与眷恋。</p>
+ <p><a href="https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/main/docs/HOW_IT_WORKS.md">MisakaZentai · 大肥鱼眼中的 world.execute(me)</a>　双窗安排了两条同时发生的事件。本片让两层玻璃盘在正面重合，侧面才看出先后。</p>
+ <p><a href="https://github.com/FrostNovaOrg/world-execute-web">FrostNova · world-execute-web</a>　实时 WebGL2 播放器会把画面里出现的代码与真实源文件关联。这里仅留下改变叙事的那行读盘逻辑。</p>
+ <p class="hint">参考依据为项目文档、官方包装页和展映说明。样片的图形、运动与程序为本提案独立制作，未使用上述作品素材。</p>
+</section>
+<footer><span>ONE TURN BEHIND　<i>;</i>　CONCEPT STUDY</span><a href="preview.mp4">打开无声样片 ↗</a></footer>
+</div>
+<script>
+const film=document.querySelector('#sample'),control=document.querySelector('#play')
+const marks=Array.from(document.querySelectorAll('nav button')),caption=document.querySelector('#caption')
+const names=['白笔从十二点出发','红笔从六点接力','两道轨迹织成花窗','两短一长，连卡顿也相同','侧转后看见读写盘','提前去十二点等你']
+const start=async()=>{try{await film.play()}catch{caption.textContent='请使用视频控件播放'}}
+function track(){
+ const active=marks.filter(x=>film.currentTime>=Number(x.dataset.at)).length-1
+ marks.forEach((b,i)=>b.setAttribute('aria-current',String(i===active)))
+ caption.textContent=names[active]||names[0]
+}
+control.addEventListener('click',()=>{if(film.paused){if(film.ended)film.currentTime=0;start()}else film.pause()})
+film.addEventListener('play',()=>{control.children[0].textContent='Ⅱ';control.children[1].textContent='暂停样片';track()})
+film.addEventListener('pause',()=>{control.children[0].textContent='▶';control.children[1].textContent=film.ended?'重播样片':'继续播放'})
+film.addEventListener('timeupdate',track)
+marks.forEach(b=>b.addEventListener('click',()=>{film.currentTime=Number(b.dataset.at);track();start();if(innerWidth<781)film.scrollIntoView({block:'center'})}))
+</script>
+</html>

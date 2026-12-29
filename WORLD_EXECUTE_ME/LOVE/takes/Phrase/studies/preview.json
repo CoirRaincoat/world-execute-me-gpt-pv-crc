@@ -1,0 +1,80 @@
+{
+  "shot": {
+    "reference": "LOVE-Accent.mp4",
+    "frame_range_half_open": [
+      0,
+      1020
+    ],
+    "left": "Accent-shot.mp4",
+    "right": "Phrase-shot.mp4",
+    "fps": 60,
+    "seconds": 17.0,
+    "sha256": {
+      "Accent-shot.mp4": "861e5126280bf87e2797572baf5b43d0c56cd61fe01f53db581468d83f221dd1",
+      "Phrase-shot.mp4": "0673e4f698909bdac413b866882d436e91af05fb6066185b04cb045a113f236c",
+      "Phrase-vs-Accent.mp4": "3c99b07dc0f2c03139297939d2de55f7b332d6de88a498bfc1e7d3fc845efd96"
+    },
+    "decoded_frames_each": 1020,
+    "shot_packets_identical_to_masters": true,
+    "audio_packets_identical": true,
+    "decoded_audio_identical_for_all_cuts": true,
+    "aac_priming_samples": 1024,
+    "aac_last_duration": 132,
+    "aac_packets": 734,
+    "samples_per_channel": 749700,
+    "sample_rate": 44100,
+    "stereo_f32le_sha256": "04cdc5d9af12fc351b9411466eabaf0121b1880d292d3508daa2e81bbcf49d12"
+  },
+  "moon": {
+    "reference": "LOVE-Accent.mp4",
+    "frame_range_half_open": [
+      1415,
+      1736
+    ],
+    "left": "Accent-moon.mp4",
+    "right": "Phrase-moon.mp4",
+    "fps": 60,
+    "seconds": 5.35,
+    "sha256": {
+      "Accent-moon.mp4": "067aabfad4755ba842f5c2d593991187599ea61c4a8f38c7dd054cf6a653f1e1",
+      "Phrase-moon.mp4": "54c8441ff38435bc36e24e65533705aac43ca9a94a1b5491d2d947004a4e2274",
+      "Phrase-vs-Accent-moon.mp4": "d2574b1b5762406c8dea555376504a169b466698e3d1c73270905eeb903ca25d"
+    },
+    "decoded_frames_each": 321,
+    "shot_packets_identical_to_masters": true,
+    "audio_packets_identical": true,
+    "decoded_audio_identical_for_all_cuts": true,
+    "aac_priming_samples": 1689,
+    "aac_last_duration": 56,
+    "aac_packets": 233,
+    "samples_per_channel": 235935,
+    "sample_rate": 44100,
+    "stereo_f32le_sha256": "2b2da16558078a4f786e685739ed449f1216ebbda367389992999c1d9e375d29"
+  },
+  "bloom": {
+    "reference": "LOVE-Accent.mp4",
+    "frame_range_half_open": [
+      3472,
+      3709
+    ],
+    "left": "Accent-bloom.mp4",
+    "right": "Phrase-bloom.mp4",
+    "fps": 60,
+    "seconds": 3.95,
+    "sha256": {
+      "Accent-bloom.mp4": "5d5eab558b0eccb50a0552f7ae32e1763683b4aa38f7c070811e6e269925519e",
+      "Phrase-bloom.mp4": "ebb6004b6a3afcc8eb1993df4b558de0bdfa2944d8327b4a3867db29ed7550ff",
+      "Phrase-vs-Accent-bloom.mp4": "7c1a0d7eff9092cdc63697f2253bd576d1f5435aeb1f352097d4517ab8b83b6f"
+    },
+    "decoded_frames_each": 237,
+    "shot_packets_identical_to_masters": true,
+    "audio_packets_identical": true,
+    "decoded_audio_identical_for_all_cuts": true,
+    "aac_priming_samples": 1136,
+    "aac_last_duration": 227,
+    "aac_packets": 172,
+    "samples_per_channel": 174195,
+    "sample_rate": 44100,
+    "stereo_f32le_sha256": "f4792c04116eaf819ba6087e447b8f0eaae4554a10a9794c65add73e1f404ec5"
+  }
+}

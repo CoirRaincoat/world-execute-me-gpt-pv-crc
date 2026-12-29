@@ -1,0 +1,107 @@
+[
+  {
+    "file": "LOVE-Flow.mp4",
+    "bytes": 128054105,
+    "frames": 2658,
+    "fps": 60,
+    "seconds": 44.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "a35156a88d6085b1436410d51c05080d5e61dfbb583d8ed43bfafa7a1b58730d",
+    "audio_identical_to": "../Bloom/LOVE-Bloom.mp4",
+    "luma_range": [
+      20.32,
+      237.83
+    ],
+    "largest_frame_changes": [
+      1090,
+      2009,
+      2008,
+      1091,
+      2602,
+      1772,
+      2007,
+      1773,
+      1089,
+      1529
+    ],
+    "unchanged_packet_ranges": [
+      [
+        0,
+        442
+      ],
+      [
+        886,
+        2657
+      ]
+    ]
+  },
+  {
+    "file": "LOVE-Flow-focus.mp4",
+    "bytes": 29211642,
+    "frames": 665,
+    "fps": 60,
+    "seconds": 11.083333,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1920x1080",
+    "audio": "aac",
+    "audio_packet_sha256": "d4e6b7fda6d660b49e5c6ace52e5b7074cf30276c4121333dbbb9b6d71c486f5",
+    "audio_identical_to": null,
+    "luma_range": [
+      20.32,
+      231.68
+    ],
+    "largest_frame_changes": [
+      647,
+      648,
+      646,
+      478,
+      649,
+      477,
+      479,
+      476,
+      650,
+      475
+    ],
+    "audio_offset_samples_16k": 0
+  },
+  {
+    "file": "compare.mp4",
+    "bytes": 11417419,
+    "frames": 498,
+    "fps": 60,
+    "seconds": 8.3,
+    "uniform_pts": true,
+    "faststart": true,
+    "pixel_format": "yuv420p",
+    "video": "h264",
+    "size": "1280x1440",
+    "audio": "aac",
+    "audio_packet_sha256": "a321cee359b71a32a089289d2bf9afc16ba5c2b618079e32f47a1e0ad2cc74ac",
+    "audio_identical_to": null,
+    "luma_range": [
+      20.17,
+      96.41
+    ],
+    "largest_frame_changes": [
+      495,
+      494,
+      496,
+      493,
+      497,
+      492,
+      491,
+      490,
+      329,
+      328
+    ],
+    "audio_offset_samples_16k": 0
+  }
+]

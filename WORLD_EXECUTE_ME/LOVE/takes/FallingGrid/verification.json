@@ -1,0 +1,33 @@
+{
+  "file": "LOVE-Falling-Grid.mp4",
+  "bytes": 129109351,
+  "frames": 2658,
+  "fps": 60,
+  "seconds": 44.3,
+  "video": "H.264 1920x1080 yuv420p",
+  "audio": "AAC 44100",
+  "faststart": true,
+  "full_decode": true,
+  "gray_board_unchanged_ranges_inclusive": [
+    [
+      0,
+      1493
+    ],
+    [
+      1564,
+      2657
+    ]
+  ],
+  "reencoded_inclusive": [
+    1494,
+    1563
+  ],
+  "sin_unchanged": true,
+  "excerpt_frames": 308,
+  "excerpt_audio_offset_at_16k": 0,
+  "video_packet_payloads_and_times_match": true,
+  "board_decoded_yuv_sha256": "a537b9c5d45dc00fbc8f5363620639497c068f730bc08f2a9f610397c959abf5",
+  "gray_board_audio_payloads_and_times_match": true,
+  "gray_board_decoded_pcm_sha256": "06dde547de8fa4a32b2e6dc3130f0abab3ce8107ed989f830ef6f00feec17079",
+  "audio_packets": 1909
+}

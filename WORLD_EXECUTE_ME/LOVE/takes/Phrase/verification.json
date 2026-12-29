@@ -1,0 +1,197 @@
+{
+  "output": "LOVE-Phrase.mp4",
+  "source": "LOVE-Accent.mp4",
+  "source_sha256": "324a3ded99036dd953d2874d8c48a2fbe1a966e448134bcef2b36cc738ad5830",
+  "bytes": 230975049,
+  "sha256": "087571244ff31a16e584fcbc063f7979365064c05356243d1ac8615d2f497510",
+  "fps": 60,
+  "frames": 4449,
+  "seconds": 74.15,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "video_time_base": "1/15360",
+  "decoded": true,
+  "continuous_timestamps": true,
+  "faststart": true,
+  "keyframe_joins": [
+    140,
+    175,
+    210,
+    248,
+    284,
+    320,
+    356,
+    392,
+    428,
+    464,
+    500,
+    536,
+    572,
+    626,
+    657,
+    688,
+    719,
+    750,
+    780,
+    1505,
+    1535,
+    1565,
+    1600,
+    3532,
+    3562,
+    3593,
+    3618,
+    3643
+  ],
+  "edited_ranges_half_open": [
+    [
+      140,
+      572
+    ],
+    [
+      626,
+      780
+    ],
+    [
+      1505,
+      1600
+    ],
+    [
+      3532,
+      3643
+    ]
+  ],
+  "rendered_segments": [
+    [
+      140,
+      175
+    ],
+    [
+      175,
+      210
+    ],
+    [
+      210,
+      248
+    ],
+    [
+      248,
+      284
+    ],
+    [
+      284,
+      320
+    ],
+    [
+      320,
+      356
+    ],
+    [
+      356,
+      392
+    ],
+    [
+      392,
+      428
+    ],
+    [
+      428,
+      464
+    ],
+    [
+      464,
+      500
+    ],
+    [
+      500,
+      536
+    ],
+    [
+      536,
+      572
+    ],
+    [
+      626,
+      657
+    ],
+    [
+      657,
+      688
+    ],
+    [
+      688,
+      719
+    ],
+    [
+      719,
+      750
+    ],
+    [
+      750,
+      780
+    ],
+    [
+      1505,
+      1535
+    ],
+    [
+      1535,
+      1565
+    ],
+    [
+      1565,
+      1600
+    ],
+    [
+      3532,
+      3562
+    ],
+    [
+      3562,
+      3593
+    ],
+    [
+      3593,
+      3618
+    ],
+    [
+      3618,
+      3643
+    ]
+  ],
+  "rendered_packets": 792,
+  "preserved_ranges_half_open": [
+    [
+      0,
+      140
+    ],
+    [
+      572,
+      626
+    ],
+    [
+      780,
+      1505
+    ],
+    [
+      1600,
+      3532
+    ],
+    [
+      3643,
+      4449
+    ]
+  ],
+  "preserved_packets_identical": 3657,
+  "split_packets_identical": 54,
+  "changed_video_packets": 792,
+  "aac_priming_samples": 1024,
+  "aac_packets": 3195,
+  "audio_packets_identical": true,
+  "decoded_audio_identical": true,
+  "sample_rate": 44100,
+  "samples_per_channel": 3270015,
+  "stereo_f32le_sha256": "cdf0b9de07ff99fc7ae976e39418f985147c81339ffa9651c94302139f3d6d69"
+}
